@@ -1059,6 +1059,42 @@
       "sub": "Limited contractual escrow role",
       "flag": "",
       "core": false
+    },
+    "ALLIANCE_ADVISORS": {
+      "x": 3150,
+      "y": 900,
+      "r": 48,
+      "name": "Alliance Advisors",
+      "sub": "TMTG proxy solicitor · November 2026",
+      "flag": "",
+      "core": false
+    },
+    "US_DOE": {
+      "x": 2800,
+      "y": 1250,
+      "r": 48,
+      "name": "U.S. Department of Energy",
+      "sub": "Genesis Mission · dated agency records",
+      "flag": "",
+      "core": false
+    },
+    "RTI_TECHWERX": {
+      "x": 3100,
+      "y": 1400,
+      "r": 48,
+      "name": "RTI International / TechWerx",
+      "sub": "Genesis consortium intermediary",
+      "flag": "",
+      "core": false
+    },
+    "PETER_EDWARD_ROSE": {
+      "x": -650,
+      "y": 2100,
+      "r": 48,
+      "name": "Peter Edward Rose",
+      "sub": "Federal pardon · November 20, 2026",
+      "flag": "",
+      "core": false
     }
   },
   "edges": [
@@ -2057,6 +2093,30 @@
       "US_DHS_BUYER",
       "A",
       "Limited escrow role · Prairie agreement"
+    ],
+    [
+      "TMTG",
+      "ALLIANCE_ADVISORS",
+      "A",
+      "Reported $1.6M proxy retainer · Nov 25"
+    ],
+    [
+      "US_DOE",
+      "RTI_TECHWERX",
+      "A",
+      "Consortium administrator · Feb 2026"
+    ],
+    [
+      "US_DOE",
+      "OPENAI",
+      "A",
+      "Reported signed MOU · Dec 2025"
+    ],
+    [
+      "TRUMP",
+      "PETER_EDWARD_ROSE",
+      "A",
+      "Federal pardon · Nov 20, 2026"
     ]
   ]
 }
