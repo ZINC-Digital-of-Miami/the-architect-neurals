@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-11-29",
   "categories": [
     {
       "id": "financial-history",
@@ -271,7 +271,8 @@
         "LOU_BARLETTA",
         "RICK_SANTORUM",
         "GEORGE_BOCHETTO",
-        "TREVOR_MILTON"
+        "TREVOR_MILTON",
+        "PETER_EDWARD_ROSE"
       ],
       "reportLinks": [
         {
@@ -292,7 +293,7 @@
         "judicial"
       ],
       "createdAt": "2026-09-08",
-      "updatedAt": "2026-11-03"
+      "updatedAt": "2026-11-29"
     },
     {
       "id": "ownership-disclosures",
@@ -332,7 +333,8 @@
         "TRUMP_47_COMMITTEE_C00867937",
         "ALT5_DIGITAL",
         "CONCRETE",
-        "US_BANK_TRUST_NA"
+        "US_BANK_TRUST_NA",
+        "ALLIANCE_ADVISORS"
       ],
       "reportLinks": [
         {
@@ -354,7 +356,7 @@
         "financing"
       ],
       "createdAt": "2026-09-08",
-      "updatedAt": "2026-11-22"
+      "updatedAt": "2026-11-29"
     },
     {
       "id": "digital-assets",
@@ -637,7 +639,9 @@
         "FCC",
         "G42",
         "INCEPTION42",
-        "OPENAI"
+        "OPENAI",
+        "US_DOE",
+        "RTI_TECHWERX"
       ],
       "reportLinks": [
         {
@@ -670,7 +674,7 @@
         "Stargate"
       ],
       "createdAt": "2026-09-08",
-      "updatedAt": "2026-09-08"
+      "updatedAt": "2026-11-29"
     },
     {
       "id": "historical-comparisons",
@@ -752,7 +756,8 @@
         "TRUMP_REVOCABLE_TRUST",
         "FREEDOM_250_LLC",
         "DONALD_TRUMP_JR",
-        "US_BANK_TRUST_NA"
+        "US_BANK_TRUST_NA",
+        "ALLIANCE_ADVISORS"
       ],
       "reportLinks": [
         {
@@ -780,7 +785,7 @@
         "Wilbur Ross"
       ],
       "createdAt": "2026-09-08",
-      "updatedAt": "2026-11-22"
+      "updatedAt": "2026-11-29"
     },
     {
       "id": "pay-to-play-corruption",
@@ -851,7 +856,8 @@
         "TREVOR_MILTON",
         "MAHA_ALLIANCE_C00888172",
         "TRUMP_47_COMMITTEE_C00867937",
-        "RICHARD_BLUMENTHAL"
+        "RICHARD_BLUMENTHAL",
+        "PETER_EDWARD_ROSE"
       ],
       "reportLinks": [
         {
@@ -917,7 +923,7 @@
         "official decisions"
       ],
       "createdAt": "2026-09-23",
-      "updatedAt": "2026-11-03"
+      "updatedAt": "2026-11-29"
     }
   ],
   "sources": [
@@ -4017,6 +4023,237 @@
       "publishedAt": "2026-11-19",
       "accessedAt": "2026-11-22",
       "locator": "Dated announcement and linked sponsor-provided resolution"
+    },
+    {
+      "id": "nov29-alliance",
+      "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038289/djt20261125_defa14a.htm",
+      "title": "TMTG proxy supplement: Alliance fees",
+      "publisher": "Trump Media & Technology Group Corp.",
+      "originId": "tmtg",
+      "sourceType": "official_record",
+      "publishedAt": "2026-11-25",
+      "accessedAt": "2026-11-29",
+      "locator": "Original record personally inspected; document dates retained"
+    },
+    {
+      "id": "nov29-trust",
+      "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038072/djt20261119_def14a.htm",
+      "title": "TMTG definitive proxy",
+      "publisher": "Trump Media & Technology Group Corp.",
+      "originId": "tmtg",
+      "sourceType": "official_record",
+      "publishedAt": "2026-11-23",
+      "accessedAt": "2026-11-29",
+      "locator": "Original record personally inspected; document dates retained"
+    },
+    {
+      "id": "nov29-mcgurn",
+      "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038086/rdgdoc.xml",
+      "title": "Kevin McGurn withholding Form 4",
+      "publisher": "SEC filer Kevin McGurn",
+      "originId": "sec-mcgurn",
+      "sourceType": "official_record",
+      "publishedAt": "2026-11-23",
+      "accessedAt": "2026-11-29",
+      "locator": "Original record personally inspected; document dates retained"
+    },
+    {
+      "id": "nov29-rose",
+      "url": "https://www.justice.gov/pardon/media/1473841/dl?inline=",
+      "title": "Peter Edward Rose signed pardon warrant",
+      "publisher": "United States President / DOJ",
+      "originId": "President of the United States",
+      "sourceType": "official_record",
+      "publishedAt": "2026-11-20",
+      "accessedAt": "2026-11-29",
+      "locator": "Original record personally inspected; document dates retained"
+    },
+    {
+      "id": "nov29-phang",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.cadc.43804/gov.uscourts.cadc.43804.01208911865.0.pdf",
+      "title": "Phang 26-5389 stay-motion briefing order",
+      "publisher": "D.C. Circuit",
+      "originId": "dc-circuit-phang",
+      "sourceType": "official_record",
+      "publishedAt": "2026-11-24",
+      "accessedAt": "2026-11-29",
+      "locator": "Original record personally inspected; document dates retained"
+    },
+    {
+      "id": "nov29-california",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.1043513/gov.uscourts.cacd.1043513.183.0.pdf",
+      "title": "California appeal 26-7231 dismissal and mandate",
+      "publisher": "Ninth Circuit",
+      "originId": "us-ninth-circuit",
+      "sourceType": "official_record",
+      "publishedAt": "2026-11-18",
+      "accessedAt": "2026-11-29",
+      "locator": "Original record personally inspected; document dates retained"
+    },
+    {
+      "id": "nov29-sd4",
+      "url": "https://electionresults.sos.mn.gov/Results/Recount/Index?ersElectionId=201&recountId=62&scenario=RecountStatewide",
+      "title": "Minnesota SD4 unofficial recount totals",
+      "publisher": "Minnesota Secretary of State",
+      "originId": "minnesota-sos",
+      "sourceType": "official_record",
+      "publishedAt": "2026-11-25",
+      "accessedAt": "2026-11-29",
+      "locator": "Original record personally inspected; document dates retained"
+    },
+    {
+      "id": "nov29-hd32a",
+      "url": "https://electionresults.sos.mn.gov/Results/Recount/Index?ersElectionId=201&recountId=61&scenario=RecountStatewide",
+      "title": "Minnesota HD32A unofficial recount totals",
+      "publisher": "Minnesota Secretary of State",
+      "originId": "minnesota-sos",
+      "sourceType": "official_record",
+      "publishedAt": "2026-11-24",
+      "accessedAt": "2026-11-29",
+      "locator": "Original record personally inspected; document dates retained"
+    },
+    {
+      "id": "nov29-thurston",
+      "url": "https://www.thurstoncountywa.gov/news/thurston-county-canvassing-board-certifies-election-receives-update-anticipated-machine-recount",
+      "title": "Thurston certification and anticipated recount",
+      "publisher": "Thurston County",
+      "originId": "thurston-county",
+      "sourceType": "official_record",
+      "publishedAt": "2026-11-24",
+      "accessedAt": "2026-11-29",
+      "locator": "Original record personally inspected; document dates retained"
+    },
+    {
+      "id": "nov29-germany",
+      "url": "https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Pressemitteilungen_2026/20261127_Sondersitzung_MP-Wahl.pdf",
+      "title": "December 8 special-session invitation",
+      "publisher": "Landtag Sachsen-Anhalt",
+      "originId": "landtag-sachsen-anhalt",
+      "sourceType": "official_record",
+      "publishedAt": "2026-11-27",
+      "accessedAt": "2026-11-29",
+      "locator": "Original record personally inspected; document dates retained"
+    },
+    {
+      "id": "nov29-ofac",
+      "url": "https://ofac.treasury.gov/recent-actions/20261123",
+      "title": "Iran-related designations",
+      "publisher": "OFAC",
+      "originId": "us-treasury-ofac",
+      "sourceType": "official_record",
+      "publishedAt": "2026-11-23",
+      "accessedAt": "2026-11-29",
+      "locator": "Original record personally inspected; document dates retained"
+    },
+    {
+      "id": "nov29-treasury",
+      "url": "https://home.treasury.gov/news/press-releases/sb0699",
+      "title": "Iran shadow-banking designation explanations",
+      "publisher": "US Treasury",
+      "originId": "us-treasury-ofac",
+      "sourceType": "official_record",
+      "publishedAt": "2026-11-23",
+      "accessedAt": "2026-11-29",
+      "locator": "Original record personally inspected; document dates retained"
+    },
+    {
+      "id": "nov29-genesis",
+      "url": "https://www.energy.gov/articles/fact-sheet-energy-department-delivering-president-trumps-genesis-mission",
+      "title": "Genesis first-year update",
+      "publisher": "Department of Energy",
+      "originId": "us-doe",
+      "sourceType": "official_record",
+      "publishedAt": "2026-11-24",
+      "accessedAt": "2026-11-29",
+      "locator": "Original record personally inspected; document dates retained"
+    },
+    {
+      "id": "nov29-mou",
+      "url": "https://www.energy.gov/articles/energy-department-announces-collaboration-agreements-24-organizations-advance-genesis",
+      "title": "Genesis signed MOU participants",
+      "publisher": "Department of Energy",
+      "originId": "us-doe",
+      "sourceType": "official_record",
+      "publishedAt": "2025-12-18",
+      "accessedAt": "2026-11-29",
+      "locator": "Original record personally inspected; document dates retained"
+    },
+    {
+      "id": "nov29-intermediary",
+      "url": "https://www.energy.gov/articles/energy-department-launches-genesis-mission-consortium-accelerate-ai-driven-scientific",
+      "title": "Genesis consortium intermediary",
+      "publisher": "Department of Energy",
+      "originId": "us-doe",
+      "sourceType": "official_record",
+      "publishedAt": "2026-02-09",
+      "accessedAt": "2026-11-29",
+      "locator": "Original record personally inspected; document dates retained"
+    },
+    {
+      "id": "nov29-terms",
+      "url": "https://genesismissionconsortium.org/terms-of-use",
+      "title": "Genesis consortium terms and intermediary agreement identifier",
+      "publisher": "RTI International / TechWerx",
+      "originId": "rti-international",
+      "sourceType": "official_record",
+      "publishedAt": "2026-03-19",
+      "accessedAt": "2026-11-29",
+      "locator": "Original record personally inspected; document dates retained"
+    },
+    {
+      "id": "nov29-membership",
+      "url": "https://www.genesismissionconsortium.org/membership",
+      "title": "Genesis membership interest conditions",
+      "publisher": "RTI International / TechWerx",
+      "originId": "rti-international",
+      "sourceType": "official_record",
+      "publishedAt": null,
+      "accessedAt": "2026-11-29",
+      "locator": "Original record personally inspected; document dates retained"
+    },
+    {
+      "id": "nov29-detention",
+      "url": "https://cases.justia.com/federal/district-courts/minnesota/mndce/0%3A2026cv04795/237376/9/0.pdf",
+      "title": "Jorge L. habeas order, 26-CV-4795",
+      "publisher": "District of Minnesota",
+      "originId": "us-district-minnesota",
+      "sourceType": "official_record",
+      "publishedAt": "2026-11-23",
+      "accessedAt": "2026-11-29",
+      "locator": "Original record personally inspected; document dates retained"
+    },
+    {
+      "id": "nov29-g17",
+      "url": "https://www.federalreserve.gov/releases/g17/Revisions/20261124/DefaultRev.htm",
+      "title": "Industrial production annual revision",
+      "publisher": "Federal Reserve Board",
+      "originId": "federal-reserve-board",
+      "sourceType": "official_record",
+      "publishedAt": "2026-11-24",
+      "accessedAt": "2026-11-29",
+      "locator": "Original record personally inspected; document dates retained"
+    },
+    {
+      "id": "nov29-ptec",
+      "url": "https://www.energy.gov/articles/fact-sheet-energy-department-strengthening-transatlantic-energy-security",
+      "title": "Transatlantic energy agreements disclosure",
+      "publisher": "Department of Energy",
+      "originId": "us-doe",
+      "sourceType": "official_record",
+      "publishedAt": "2026-11-23",
+      "accessedAt": "2026-11-29",
+      "locator": "Original record personally inspected; document dates retained"
+    },
+    {
+      "id": "nov29-king",
+      "url": "https://cdn.kingcounty.gov/-/media/king-county/depts/elections/results/2026/11/2026nov-electionsummaryreport.pdf?hash=7217C553BADE8274B4E9EB0935AE60DD&rev=e960a3e70b3744f79f79923371da718f",
+      "title": "King County election summary, November 24 at 10:01 AM",
+      "publisher": "King County Elections",
+      "originId": "king-county-elections",
+      "sourceType": "official_record",
+      "publishedAt": "2026-11-24",
+      "accessedAt": "2026-11-29",
+      "locator": "Pages 1–3: totals, challenged ballots, empty envelopes and review rejects"
     }
   ],
   "claims": [
@@ -8299,6 +8536,233 @@
       "reviewedAt": "2026-11-22",
       "recordType": "Original source inspected",
       "status": "lead"
+    },
+    {
+      "id": "nov29-alliance-retainer",
+      "text": "TMTG reports paying Alliance Advisors a $1.6 million initial retainer for shareholder proxy solicitation.",
+      "context": "November 25 disclosure; exact payment date unstated. $8–13 million is estimated total fees for both December 14 meetings plus costs, not paid consideration or an additional retainer. No political advocacy or illicit exchange established.",
+      "sourceIds": [
+        "nov29-alliance"
+      ],
+      "topicIds": [
+        "ownership-disclosures",
+        "trump-later-financing"
+      ],
+      "entityIds": [
+        "TMTG",
+        "ALLIANCE_ADVISORS"
+      ],
+      "eventDate": "2026-11-25",
+      "reviewedAt": "2026-11-29",
+      "recordType": "Original source inspected",
+      "status": "documented"
+    },
+    {
+      "id": "nov29-doe-intermediary",
+      "text": "DOE identifies TechWerx, operated by RTI International, as administrator of the Genesis Mission Consortium.",
+      "context": "February 9 announcement newly inspected. Website terms identify PIA DE-EE0011482; underlying signed instrument and compensation not inspected. Administration does not establish ownership or control of participants.",
+      "sourceIds": [
+        "nov29-intermediary",
+        "nov29-terms"
+      ],
+      "topicIds": [
+        "technology-infrastructure"
+      ],
+      "entityIds": [
+        "US_DOE",
+        "RTI_TECHWERX"
+      ],
+      "eventDate": "2026-02-09",
+      "reviewedAt": "2026-11-29",
+      "recordType": "Original source inspected",
+      "status": "documented"
+    },
+    {
+      "id": "nov29-doe-openai-mou",
+      "text": "DOE lists OpenAI among organizations that signed Genesis collaboration MOUs as of December 18, 2025.",
+      "context": "Agency-reported historical MOU, not a November 2026 contract payment or proof of completed resources; individual signed MOU not inspected.",
+      "sourceIds": [
+        "nov29-mou"
+      ],
+      "topicIds": [
+        "technology-infrastructure"
+      ],
+      "entityIds": [
+        "US_DOE",
+        "OPENAI"
+      ],
+      "eventDate": "2025-12-18",
+      "reviewedAt": "2026-11-29",
+      "recordType": "Original source inspected",
+      "status": "documented"
+    },
+    {
+      "id": "nov29-rose-grant",
+      "text": "The signed November 20, 2026 warrant grants Peter Edward Rose a full unconditional federal pardon for United States v. Rose, 1:90-CR-044.",
+      "context": "Historical grant newly inspected; DOJ page update November 23 is not grant date or proven first disclosure. No paid advocacy or outstanding fine balance established.",
+      "sourceIds": [
+        "nov29-rose"
+      ],
+      "topicIds": [
+        "executive-authority",
+        "pay-to-play-corruption"
+      ],
+      "entityIds": [
+        "TRUMP",
+        "PETER_EDWARD_ROSE"
+      ],
+      "eventDate": "2026-11-20",
+      "reviewedAt": "2026-11-29",
+      "recordType": "Original source inspected",
+      "status": "documented"
+    },
+    {
+      "id": "nov29-phang-finding",
+      "text": "The November 24 order in appeal 26-5389 sets December 3 and 8 response and reply deadlines for a stay motion.",
+      "context": "Motion existence is established; filing time, expedition request, fulfillment of conditional temporary stay and actual publication remain unresolved.",
+      "sourceIds": [
+        "nov29-phang"
+      ],
+      "topicIds": [
+        "executive-authority"
+      ],
+      "entityIds": [],
+      "eventDate": "2026-11-24",
+      "reviewedAt": "2026-11-29",
+      "recordType": "Original source inspected",
+      "status": "documented"
+    },
+    {
+      "id": "nov29-california-finding",
+      "text": "The Ninth Circuit granted dismissal of appeal 26-7231 and issued its mandate on November 18.",
+      "context": "Newly obtained historical order, not current-week event; fees reserved, not awarded; no voter eligibility merits ruling.",
+      "sourceIds": [
+        "nov29-california"
+      ],
+      "topicIds": [
+        "executive-authority",
+        "us-midterms"
+      ],
+      "entityIds": [],
+      "eventDate": "2026-11-18",
+      "reviewedAt": "2026-11-29",
+      "recordType": "Original source inspected",
+      "status": "documented"
+    },
+    {
+      "id": "nov29-sd4-finding",
+      "text": "Minnesota SD 4 recount page updated November 25 reports all 68 precincts recounted, Peterson 18,143 and Kupec 18,138.",
+      "context": "Totals explicitly unofficial; challenged ballots already included and subject to board decisions. No certified winner inferred.",
+      "sourceIds": [
+        "nov29-sd4"
+      ],
+      "topicIds": [
+        "us-midterms"
+      ],
+      "entityIds": [],
+      "eventDate": "2026-11-25",
+      "reviewedAt": "2026-11-29",
+      "recordType": "Original source inspected",
+      "status": "documented"
+    },
+    {
+      "id": "nov29-thurston-finding",
+      "text": "Thurston County announced certification of the November 3 election on November 24.",
+      "context": "County result only; anticipated LD 35 recount remains conditional on state call. No subsequent operative judicial order inferred.",
+      "sourceIds": [
+        "nov29-thurston"
+      ],
+      "topicIds": [
+        "us-midterms"
+      ],
+      "entityIds": [],
+      "eventDate": "2026-11-24",
+      "reviewedAt": "2026-11-29",
+      "recordType": "Original source inspected",
+      "status": "documented"
+    },
+    {
+      "id": "nov29-germany-finding",
+      "text": "Landtag November 27 invitation schedules minister-president election session December 8 after a sufficient requisition.",
+      "context": "AfD and Die Linke nominations received; no result or coalition established; elders council December 2 still future.",
+      "sourceIds": [
+        "nov29-germany"
+      ],
+      "topicIds": [
+        "germany-afd"
+      ],
+      "entityIds": [],
+      "eventDate": "2026-11-27",
+      "reviewedAt": "2026-11-29",
+      "recordType": "Original source inspected",
+      "status": "documented"
+    },
+    {
+      "id": "nov29-ofac-finding",
+      "text": "OFAC added named Iranian exchange houses, intermediaries and personnel to its sanctions list on November 23.",
+      "context": "Designation is official act; Treasury underlying transaction and ownership assertions remain attributed agency determinations, not independent proof of each alleged transaction.",
+      "sourceIds": [
+        "nov29-ofac"
+      ],
+      "topicIds": [
+        "iran-us-decisions",
+        "war-trade"
+      ],
+      "entityIds": [],
+      "eventDate": "2026-11-23",
+      "reviewedAt": "2026-11-29",
+      "recordType": "Original source inspected",
+      "status": "documented"
+    },
+    {
+      "id": "nov29-detention-finding",
+      "text": "Judge Jeffrey Bryan ordered Jorge L. released November 23 and compliance evidence November 24 in 26-CV-4795.",
+      "context": "Order establishes court findings and duties, not actual release. Court did not decide deliberate misleading regarding two warrants; government arguments retained.",
+      "sourceIds": [
+        "nov29-detention"
+      ],
+      "topicIds": [
+        "enforcement-surveillance",
+        "executive-authority"
+      ],
+      "entityIds": [],
+      "eventDate": "2026-11-23",
+      "reviewedAt": "2026-11-29",
+      "recordType": "Original source inspected",
+      "status": "documented"
+    },
+    {
+      "id": "nov29-g17-finding",
+      "text": "Federal Reserve November 24 annual revision changes production/capacity history and rebases indexes to 2022.",
+      "context": "Release date differs from observation dates; aggregate and component revisions differ; no policy causality inferred.",
+      "sourceIds": [
+        "nov29-g17"
+      ],
+      "topicIds": [
+        "war-trade",
+        "corrections-provenance"
+      ],
+      "entityIds": [],
+      "eventDate": "2026-11-24",
+      "reviewedAt": "2026-11-29",
+      "recordType": "Original source inspected",
+      "status": "documented"
+    },
+    {
+      "id": "nov29-king-accounting",
+      "text": "King County reports 963,272 returned, 954,815 verified and 954,667 tabulated ballots in its November 24 summary.",
+      "context": "Verified minus tabulated 148 reconciles to 125 empty envelopes and 23 review rejects; returned minus verified 8,457 equals 8,438 mail challenges plus 19 provisional ballots. Returned excludes 17,267 undeliverable mailings. No statewide or federal-list compliance inference.",
+      "sourceIds": [
+        "nov29-king"
+      ],
+      "topicIds": [
+        "us-midterms"
+      ],
+      "entityIds": [],
+      "eventDate": "2026-11-24",
+      "reviewedAt": "2026-11-29",
+      "recordType": "Original source inspected",
+      "status": "documented"
     }
   ],
   "comparisons": [
@@ -9738,6 +10202,36 @@
         "enforcement-surveillance"
       ],
       "reportHref": "/#chapter-h-the-warehouse-state-detention-as-an-industry"
+    },
+    {
+      "id": "ALLIANCE_ADVISORS",
+      "topicIds": [
+        "ownership-disclosures",
+        "trump-later-financing"
+      ],
+      "reportHref": "/#the-money-the-profit-architecture"
+    },
+    {
+      "id": "US_DOE",
+      "topicIds": [
+        "technology-infrastructure"
+      ],
+      "reportHref": "/#chapter-15-technology-propaganda-and-the-information-environ"
+    },
+    {
+      "id": "RTI_TECHWERX",
+      "topicIds": [
+        "technology-infrastructure"
+      ],
+      "reportHref": "/#chapter-15-technology-propaganda-and-the-information-environ"
+    },
+    {
+      "id": "PETER_EDWARD_ROSE",
+      "topicIds": [
+        "executive-authority",
+        "pay-to-play-corruption"
+      ],
+      "reportHref": "/#the-crown-the-architecture-of-power"
     }
   ],
   "relationships": [
@@ -10892,6 +11386,50 @@
       ],
       "predicate": "escrow_agent",
       "reportHref": "/briefs/2026-11-22.html"
+    },
+    {
+      "mapEdgeIndex": 166,
+      "sourceIds": [
+        "nov29-alliance"
+      ],
+      "claimIds": [
+        "nov29-alliance-retainer"
+      ],
+      "predicate": "paid_proxy_solicitor",
+      "reportHref": "/briefs/2026-11-29.html"
+    },
+    {
+      "mapEdgeIndex": 167,
+      "sourceIds": [
+        "nov29-intermediary"
+      ],
+      "claimIds": [
+        "nov29-doe-intermediary"
+      ],
+      "predicate": "consortium_intermediary",
+      "reportHref": "/briefs/2026-11-29.html"
+    },
+    {
+      "mapEdgeIndex": 168,
+      "sourceIds": [
+        "nov29-mou"
+      ],
+      "claimIds": [
+        "nov29-doe-openai-mou"
+      ],
+      "predicate": "reported_mou",
+      "reportHref": "/briefs/2026-11-29.html"
+    },
+    {
+      "mapEdgeIndex": 169,
+      "sourceIds": [
+        "nov29-rose"
+      ],
+      "claimIds": [
+        "nov29-rose-grant"
+      ],
+      "predicate": "clemency_grant",
+      "reportHref": "/briefs/2026-11-29.html"
     }
   ],
   "feedback": [
@@ -11307,6 +11845,46 @@
         "trump-later-financing"
       ],
       "reason": "Principal repurchased is not exact cash consideration; the indenture trustee is not identified as a selling noteholder."
+    },
+    {
+      "id": "nov29-proxy-not-lobbying",
+      "date": "2026-11-29",
+      "purpose": "evidence_review",
+      "decision": "reject",
+      "topicIds": [
+        "pay-to-play-corruption"
+      ],
+      "reason": "Alliance shareholder proxy solicitation does not establish political lobbying or clemency advocacy."
+    },
+    {
+      "id": "nov29-recount-not-certified",
+      "date": "2026-11-29",
+      "purpose": "evidence_review",
+      "decision": "reject",
+      "topicIds": [
+        "us-midterms"
+      ],
+      "reason": "Completed tabulation remains unofficial until canvassing decisions; challenged ballots are already included."
+    },
+    {
+      "id": "nov29-phang-order-scope",
+      "date": "2026-11-29",
+      "purpose": "evidence_review",
+      "decision": "reject",
+      "topicIds": [
+        "executive-authority"
+      ],
+      "reason": "November 24 briefing order proves a pending motion, not a granted stay or qualifying filing conditions."
+    },
+    {
+      "id": "nov29-mou-not-payment",
+      "date": "2026-11-29",
+      "purpose": "evidence_review",
+      "decision": "reject",
+      "topicIds": [
+        "technology-infrastructure"
+      ],
+      "reason": "Signed MOU announcement and membership interest do not establish procurement payment or binding contribution."
     }
   ],
   "topicProposals": [],
@@ -20794,6 +21372,809 @@
         "nov22-mdr-proposal"
       ],
       "pathIds": []
+    },
+    {
+      "id": "nov29-original-relationship-update",
+      "date": "2026-11-29",
+      "changes": [
+        {
+          "collection": "topics",
+          "id": "executive-authority",
+          "before": {
+            "id": "executive-authority",
+            "title": "Executive authority & courts",
+            "description": "Legal instruments, appointments, judicial review and observed implementation.",
+            "categoryIds": [
+              "institutions"
+            ],
+            "entityIds": [
+              "TRUMP",
+              "DOJ",
+              "SCOTUS",
+              "P2025",
+              "MUSK",
+              "SAMUEL_BENJAMIN_BANKMAN_FRIED",
+              "ANDEAN_MEDJEDOVIC",
+              "JM_BURKMAN_ASSOCIATES_LLC",
+              "ELIZABETH_STINEBAUGH",
+              "MEGAN_MILLER",
+              "CHRISTINA_LASSITER",
+              "ADMINISTRATION_PERSONNEL",
+              "MIKE_DAVIS",
+              "ZACHARY_JOHN_CZUBAK",
+              "PATRICK_THOMAS_FLEMING",
+              "MICHAEL_WAYNE_HANZUK_II",
+              "ARM_RIPPIN_TOYS_INC",
+              "WASILLA_CAMPAIGN_RALLY_2026_10_13",
+              "DAN_SULLIVAN",
+              "NICK_BEGICH",
+              "MACKENZIE_SCOTT_SPURLOCK",
+              "MO_STRATEGIES_INC",
+              "BLESSINGER_LEGAL_PLLC",
+              "EXECUTIVE_OFFICE_OF_THE_PRESIDENT",
+              "BORIS_EPSHTEYN",
+              "NATIONAL_PARK_SERVICE",
+              "FREEDOM_250_LLC",
+              "CONTINENTAL_STRATEGY_LLC",
+              "WALKER_BARRETT",
+              "JARROD_AGEN",
+              "RICHARD_WALTERS",
+              "JAMES_BLAIR",
+              "TRUMP_PRESIDENTIAL_LIBRARY",
+              "CHRIS_LACIVITA",
+              "MICHAEL_DEAN_COHEN",
+              "GHISLAINE_MAXWELL",
+              "JOHN_DOUGHERTY",
+              "DANIEL_PELLICCIOTTI",
+              "LOU_BARLETTA",
+              "RICK_SANTORUM",
+              "GEORGE_BOCHETTO",
+              "TREVOR_MILTON"
+            ],
+            "reportLinks": [
+              {
+                "label": "The Crown",
+                "href": "/#the-crown-the-architecture-of-power"
+              }
+            ],
+            "researchQuestions": [
+              "What is proposed, legally effective, stayed, appealed or implemented?",
+              "What records establish compliance with each operative order?"
+            ],
+            "status": "active",
+            "keywords": [
+              "executive order",
+              "injunction",
+              "court",
+              "appointment",
+              "judicial"
+            ],
+            "createdAt": "2026-09-08",
+            "updatedAt": "2026-11-03"
+          },
+          "after": {
+            "id": "executive-authority",
+            "title": "Executive authority & courts",
+            "description": "Legal instruments, appointments, judicial review and observed implementation.",
+            "categoryIds": [
+              "institutions"
+            ],
+            "entityIds": [
+              "TRUMP",
+              "DOJ",
+              "SCOTUS",
+              "P2025",
+              "MUSK",
+              "SAMUEL_BENJAMIN_BANKMAN_FRIED",
+              "ANDEAN_MEDJEDOVIC",
+              "JM_BURKMAN_ASSOCIATES_LLC",
+              "ELIZABETH_STINEBAUGH",
+              "MEGAN_MILLER",
+              "CHRISTINA_LASSITER",
+              "ADMINISTRATION_PERSONNEL",
+              "MIKE_DAVIS",
+              "ZACHARY_JOHN_CZUBAK",
+              "PATRICK_THOMAS_FLEMING",
+              "MICHAEL_WAYNE_HANZUK_II",
+              "ARM_RIPPIN_TOYS_INC",
+              "WASILLA_CAMPAIGN_RALLY_2026_10_13",
+              "DAN_SULLIVAN",
+              "NICK_BEGICH",
+              "MACKENZIE_SCOTT_SPURLOCK",
+              "MO_STRATEGIES_INC",
+              "BLESSINGER_LEGAL_PLLC",
+              "EXECUTIVE_OFFICE_OF_THE_PRESIDENT",
+              "BORIS_EPSHTEYN",
+              "NATIONAL_PARK_SERVICE",
+              "FREEDOM_250_LLC",
+              "CONTINENTAL_STRATEGY_LLC",
+              "WALKER_BARRETT",
+              "JARROD_AGEN",
+              "RICHARD_WALTERS",
+              "JAMES_BLAIR",
+              "TRUMP_PRESIDENTIAL_LIBRARY",
+              "CHRIS_LACIVITA",
+              "MICHAEL_DEAN_COHEN",
+              "GHISLAINE_MAXWELL",
+              "JOHN_DOUGHERTY",
+              "DANIEL_PELLICCIOTTI",
+              "LOU_BARLETTA",
+              "RICK_SANTORUM",
+              "GEORGE_BOCHETTO",
+              "TREVOR_MILTON",
+              "PETER_EDWARD_ROSE"
+            ],
+            "reportLinks": [
+              {
+                "label": "The Crown",
+                "href": "/#the-crown-the-architecture-of-power"
+              }
+            ],
+            "researchQuestions": [
+              "What is proposed, legally effective, stayed, appealed or implemented?",
+              "What records establish compliance with each operative order?"
+            ],
+            "status": "active",
+            "keywords": [
+              "executive order",
+              "injunction",
+              "court",
+              "appointment",
+              "judicial"
+            ],
+            "createdAt": "2026-09-08",
+            "updatedAt": "2026-11-29"
+          },
+          "reason": "Add source-reviewed ordinary service, intermediary, MOU and official grant entities; preserve historical records."
+        },
+        {
+          "collection": "topics",
+          "id": "ownership-disclosures",
+          "before": {
+            "id": "ownership-disclosures",
+            "title": "Ownership & financial disclosures",
+            "description": "Legal entities, beneficial interests, dated holdings and disclosed transactions.",
+            "categoryIds": [
+              "financial-history"
+            ],
+            "entityIds": [
+              "TRUMP",
+              "WLF",
+              "SONS",
+              "KUSHNER",
+              "WITKOFF",
+              "ALT5",
+              "TMTG",
+              "TRUST",
+              "LADDER_CAPITAL",
+              "LADDER_FINANCE",
+              "LADDER_FINANCE_I",
+              "AXOS",
+              "SCHWAB_BANK",
+              "DONALD_TRUMP_JR",
+              "CAPITAL_1789",
+              "ERIC_TRUMP",
+              "ZACH_WITKOFF",
+              "TAE_TECHNOLOGIES",
+              "TRUMP_REVOCABLE_TRUST",
+              "BORIS_EPSHTEYN",
+              "MEREDITH_OROURKE",
+              "NATIONAL_PARK_FOUNDATION",
+              "FREEDOM_250_LLC",
+              "REPUBLIC_OF_SRPSKA",
+              "CONTINENTAL_STRATEGY_LLC",
+              "TREVOR_MILTON",
+              "MAHA_ALLIANCE_C00888172",
+              "TRUMP_47_COMMITTEE_C00867937",
+              "ALT5_DIGITAL",
+              "CONCRETE",
+              "US_BANK_TRUST_NA"
+            ],
+            "reportLinks": [
+              {
+                "label": "The Money",
+                "href": "/#the-money-the-profit-architecture"
+              }
+            ],
+            "researchQuestions": [
+              "Who held which disclosed interest at the relevant date?",
+              "Does a cited record establish a transaction, an allegation or a proposed arrangement?"
+            ],
+            "status": "active",
+            "keywords": [
+              "ownership",
+              "disclosure",
+              "SEC",
+              "beneficial owner",
+              "contract",
+              "financing"
+            ],
+            "createdAt": "2026-09-08",
+            "updatedAt": "2026-11-22"
+          },
+          "after": {
+            "id": "ownership-disclosures",
+            "title": "Ownership & financial disclosures",
+            "description": "Legal entities, beneficial interests, dated holdings and disclosed transactions.",
+            "categoryIds": [
+              "financial-history"
+            ],
+            "entityIds": [
+              "TRUMP",
+              "WLF",
+              "SONS",
+              "KUSHNER",
+              "WITKOFF",
+              "ALT5",
+              "TMTG",
+              "TRUST",
+              "LADDER_CAPITAL",
+              "LADDER_FINANCE",
+              "LADDER_FINANCE_I",
+              "AXOS",
+              "SCHWAB_BANK",
+              "DONALD_TRUMP_JR",
+              "CAPITAL_1789",
+              "ERIC_TRUMP",
+              "ZACH_WITKOFF",
+              "TAE_TECHNOLOGIES",
+              "TRUMP_REVOCABLE_TRUST",
+              "BORIS_EPSHTEYN",
+              "MEREDITH_OROURKE",
+              "NATIONAL_PARK_FOUNDATION",
+              "FREEDOM_250_LLC",
+              "REPUBLIC_OF_SRPSKA",
+              "CONTINENTAL_STRATEGY_LLC",
+              "TREVOR_MILTON",
+              "MAHA_ALLIANCE_C00888172",
+              "TRUMP_47_COMMITTEE_C00867937",
+              "ALT5_DIGITAL",
+              "CONCRETE",
+              "US_BANK_TRUST_NA",
+              "ALLIANCE_ADVISORS"
+            ],
+            "reportLinks": [
+              {
+                "label": "The Money",
+                "href": "/#the-money-the-profit-architecture"
+              }
+            ],
+            "researchQuestions": [
+              "Who held which disclosed interest at the relevant date?",
+              "Does a cited record establish a transaction, an allegation or a proposed arrangement?"
+            ],
+            "status": "active",
+            "keywords": [
+              "ownership",
+              "disclosure",
+              "SEC",
+              "beneficial owner",
+              "contract",
+              "financing"
+            ],
+            "createdAt": "2026-09-08",
+            "updatedAt": "2026-11-29"
+          },
+          "reason": "Add source-reviewed ordinary service, intermediary, MOU and official grant entities; preserve historical records."
+        },
+        {
+          "collection": "topics",
+          "id": "technology-infrastructure",
+          "before": {
+            "id": "technology-infrastructure",
+            "title": "Technology & infrastructure",
+            "description": "Companies, procurement, infrastructure commitments and implementation records.",
+            "categoryIds": [
+              "financial-history",
+              "institutions"
+            ],
+            "entityIds": [
+              "STARGATE",
+              "PALANTIR",
+              "FCC",
+              "G42",
+              "INCEPTION42",
+              "OPENAI"
+            ],
+            "reportLinks": [
+              {
+                "label": "Chapter 15: Technology, Propaganda, and the Information Environment",
+                "href": "/#chapter-15-technology-propaganda-and-the-information-environ"
+              },
+              {
+                "label": "Chapter 21-I: The Surveillance Consolidation",
+                "href": "/#chapter-21-i-the-surveillance-consolidation"
+              },
+              {
+                "label": "Chapter K: The Network Map — Every Actor, Every Edge, Graded by Evidence",
+                "href": "/#chapter-k-the-network-map-every-actor-every-edge-graded-by-e"
+              },
+              {
+                "label": "The Money",
+                "href": "/#the-money-the-profit-architecture"
+              }
+            ],
+            "researchQuestions": [
+              "Is a figure an announcement, financing commitment, contract or completed expenditure?",
+              "Which parties, obligations and implementation dates are documented?"
+            ],
+            "status": "watching",
+            "keywords": [
+              "technology",
+              "data center",
+              "infrastructure",
+              "procurement",
+              "Stargate"
+            ],
+            "createdAt": "2026-09-08",
+            "updatedAt": "2026-09-08"
+          },
+          "after": {
+            "id": "technology-infrastructure",
+            "title": "Technology & infrastructure",
+            "description": "Companies, procurement, infrastructure commitments and implementation records.",
+            "categoryIds": [
+              "financial-history",
+              "institutions"
+            ],
+            "entityIds": [
+              "STARGATE",
+              "PALANTIR",
+              "FCC",
+              "G42",
+              "INCEPTION42",
+              "OPENAI",
+              "US_DOE",
+              "RTI_TECHWERX"
+            ],
+            "reportLinks": [
+              {
+                "label": "Chapter 15: Technology, Propaganda, and the Information Environment",
+                "href": "/#chapter-15-technology-propaganda-and-the-information-environ"
+              },
+              {
+                "label": "Chapter 21-I: The Surveillance Consolidation",
+                "href": "/#chapter-21-i-the-surveillance-consolidation"
+              },
+              {
+                "label": "Chapter K: The Network Map — Every Actor, Every Edge, Graded by Evidence",
+                "href": "/#chapter-k-the-network-map-every-actor-every-edge-graded-by-e"
+              },
+              {
+                "label": "The Money",
+                "href": "/#the-money-the-profit-architecture"
+              }
+            ],
+            "researchQuestions": [
+              "Is a figure an announcement, financing commitment, contract or completed expenditure?",
+              "Which parties, obligations and implementation dates are documented?"
+            ],
+            "status": "watching",
+            "keywords": [
+              "technology",
+              "data center",
+              "infrastructure",
+              "procurement",
+              "Stargate"
+            ],
+            "createdAt": "2026-09-08",
+            "updatedAt": "2026-11-29"
+          },
+          "reason": "Add source-reviewed ordinary service, intermediary, MOU and official grant entities; preserve historical records."
+        },
+        {
+          "collection": "topics",
+          "id": "trump-later-financing",
+          "before": {
+            "id": "trump-later-financing",
+            "title": "Trump: later financing",
+            "description": "Follow the named creditors and corporate entities in later records, with paid-off loans, reporting periods and unresolved intermediaries kept distinct.",
+            "categoryIds": [
+              "financial-history"
+            ],
+            "entityIds": [
+              "TRUMP",
+              "ROSS",
+              "ROTHSCHILD_INC",
+              "LADDER_CAPITAL",
+              "LADDER_FINANCE",
+              "LADDER_FINANCE_I",
+              "AXOS",
+              "SCHWAB_BANK",
+              "TMTG",
+              "TAE_TECHNOLOGIES",
+              "TRUMP_REVOCABLE_TRUST",
+              "FREEDOM_250_LLC",
+              "DONALD_TRUMP_JR",
+              "US_BANK_TRUST_NA"
+            ],
+            "reportLinks": [
+              {
+                "label": "The money architecture",
+                "href": "/#the-money-the-profit-architecture"
+              },
+              {
+                "label": "Early financing and creditor negotiations",
+                "href": "/topics/trump-early-financing.html"
+              }
+            ],
+            "researchQuestions": [
+              "Which exact borrower, creditor and assignee appear in the underlying loan instruments?",
+              "What later ownership, compensation or advisory record could connect a historical intermediary to a current transaction?",
+              "Which liabilities have matured, been assigned or been repaid since the reporting period?"
+            ],
+            "status": "new",
+            "keywords": [
+              "Axos",
+              "Ladder Capital",
+              "Charles Schwab",
+              "mortgage",
+              "refinancing",
+              "Rothschild",
+              "Wilbur Ross"
+            ],
+            "createdAt": "2026-09-08",
+            "updatedAt": "2026-11-22"
+          },
+          "after": {
+            "id": "trump-later-financing",
+            "title": "Trump: later financing",
+            "description": "Follow the named creditors and corporate entities in later records, with paid-off loans, reporting periods and unresolved intermediaries kept distinct.",
+            "categoryIds": [
+              "financial-history"
+            ],
+            "entityIds": [
+              "TRUMP",
+              "ROSS",
+              "ROTHSCHILD_INC",
+              "LADDER_CAPITAL",
+              "LADDER_FINANCE",
+              "LADDER_FINANCE_I",
+              "AXOS",
+              "SCHWAB_BANK",
+              "TMTG",
+              "TAE_TECHNOLOGIES",
+              "TRUMP_REVOCABLE_TRUST",
+              "FREEDOM_250_LLC",
+              "DONALD_TRUMP_JR",
+              "US_BANK_TRUST_NA",
+              "ALLIANCE_ADVISORS"
+            ],
+            "reportLinks": [
+              {
+                "label": "The money architecture",
+                "href": "/#the-money-the-profit-architecture"
+              },
+              {
+                "label": "Early financing and creditor negotiations",
+                "href": "/topics/trump-early-financing.html"
+              }
+            ],
+            "researchQuestions": [
+              "Which exact borrower, creditor and assignee appear in the underlying loan instruments?",
+              "What later ownership, compensation or advisory record could connect a historical intermediary to a current transaction?",
+              "Which liabilities have matured, been assigned or been repaid since the reporting period?"
+            ],
+            "status": "new",
+            "keywords": [
+              "Axos",
+              "Ladder Capital",
+              "Charles Schwab",
+              "mortgage",
+              "refinancing",
+              "Rothschild",
+              "Wilbur Ross"
+            ],
+            "createdAt": "2026-09-08",
+            "updatedAt": "2026-11-29"
+          },
+          "reason": "Add source-reviewed ordinary service, intermediary, MOU and official grant entities; preserve historical records."
+        },
+        {
+          "collection": "topics",
+          "id": "pay-to-play-corruption",
+          "before": {
+            "id": "pay-to-play-corruption",
+            "title": "Pay-to-play & corruption",
+            "presentation": "report-guide",
+            "description": "Follow money, access and official decisions across the report: family businesses, diplomatic interests, foreign-state revenue, pardons and the records connecting them.",
+            "categoryIds": [
+              "financial-history",
+              "institutions"
+            ],
+            "entityIds": [
+              "TRUMP",
+              "WLF",
+              "DONALD_TRUMP_JR",
+              "ERIC_TRUMP",
+              "KUSHNER",
+              "WITKOFF",
+              "ZACH_WITKOFF",
+              "ALT5",
+              "TRUST",
+              "ZHAO",
+              "CAPITAL_1789",
+              "TMTG",
+              "FREEDOM_250_LLC",
+              "CHEVRON_USA",
+              "RTX_CORP",
+              "UMAR_KREMLEV",
+              "SAMUEL_BENJAMIN_BANKMAN_FRIED",
+              "DOJ",
+              "ANDEAN_MEDJEDOVIC",
+              "JM_BURKMAN_ASSOCIATES_LLC",
+              "ELIZABETH_STINEBAUGH",
+              "MEGAN_MILLER",
+              "CHRISTINA_LASSITER",
+              "CHECKMATE_GOVERNMENT_RELATIONS",
+              "BINANCE_HOLDINGS_LTD",
+              "CHARLES_MCDOWELL",
+              "ADMINISTRATION_PERSONNEL",
+              "MUSK",
+              "MIKE_DAVIS",
+              "ZACHARY_JOHN_CZUBAK",
+              "PATRICK_THOMAS_FLEMING",
+              "MICHAEL_WAYNE_HANZUK_II",
+              "ARM_RIPPIN_TOYS_INC",
+              "WASILLA_CAMPAIGN_RALLY_2026_10_13",
+              "DAN_SULLIVAN",
+              "NICK_BEGICH",
+              "MACKENZIE_SCOTT_SPURLOCK",
+              "MO_STRATEGIES_INC",
+              "BLESSINGER_LEGAL_PLLC",
+              "EXECUTIVE_OFFICE_OF_THE_PRESIDENT",
+              "BORIS_EPSHTEYN",
+              "REPUBLIC_OF_SRPSKA",
+              "CONTINENTAL_STRATEGY_LLC",
+              "WALKER_BARRETT",
+              "JARROD_AGEN",
+              "RICHARD_WALTERS",
+              "JAMES_BLAIR",
+              "TRUMP_PRESIDENTIAL_LIBRARY",
+              "CHRIS_LACIVITA",
+              "MICHAEL_DEAN_COHEN",
+              "GHISLAINE_MAXWELL",
+              "JOHN_DOUGHERTY",
+              "DANIEL_PELLICCIOTTI",
+              "LOU_BARLETTA",
+              "RICK_SANTORUM",
+              "GEORGE_BOCHETTO",
+              "TREVOR_MILTON",
+              "MAHA_ALLIANCE_C00888172",
+              "TRUMP_47_COMMITTEE_C00867937",
+              "RICHARD_BLUMENTHAL"
+            ],
+            "reportLinks": [
+              {
+                "label": "The Money: the profit architecture",
+                "href": "/#the-money-the-profit-architecture"
+              },
+              {
+                "label": "Chapter C: the family crypto empire",
+                "href": "/#chapter-c-the-family-crypto-empire-wlfi-trump-usd1-and-the-r"
+              },
+              {
+                "label": "Chapter C-2: the crypto apparatus",
+                "href": "/#chapter-c-2-the-crypto-apparatus-a-forensic-ledger-september"
+              },
+              {
+                "label": "Chapter D: the envoy economy",
+                "href": "/#chapter-d-the-envoy-economy-kushner-the-witkoffs-and-diploma"
+              },
+              {
+                "label": "Chapter E: foreign-state revenue",
+                "href": "/#chapter-e-foreign-state-revenue-the-jet-the-gulf-and-the-emo"
+              },
+              {
+                "label": "Chapter E-2: the Qatar file",
+                "href": "/#chapter-e-2-the-qatar-file-a-security-guarantee-a-jet-a-reso"
+              },
+              {
+                "label": "Chapter E-3: the Argentina channel",
+                "href": "/#chapter-e-3-the-argentina-channel-a-40-billion-bailout-and-a"
+              },
+              {
+                "label": "Chapter F: the pardon and access market",
+                "href": "/#chapter-f-the-pardon-and-access-market"
+              },
+              {
+                "label": "Chapter G: war finance",
+                "href": "/#chapter-g-war-finance-prediction-markets-defense-portfolios-"
+              },
+              {
+                "label": "Chapter G-2: five follow-the-money streams",
+                "href": "/#chapter-g-2-five-follow-the-money-streams"
+              },
+              {
+                "label": "Chapter I: what the money architecture adds up to",
+                "href": "/#chapter-i-the-sum-what-the-money-architecture-adds-up-to"
+              }
+            ],
+            "researchQuestions": [
+              "Who paid whom, through which legal entity, and when?",
+              "Which access, appointment, pardon, contract or policy decision followed, and what do the original records establish?",
+              "What evidence connects a payment or financial interest to an official act, and what alternative explanations or denials must be tested?",
+              "Which earlier cases and cross-report connections help explain the consequences and the next records to investigate?"
+            ],
+            "status": "active",
+            "keywords": [
+              "pay-to-play",
+              "corruption",
+              "payments",
+              "access",
+              "pardons",
+              "foreign-state revenue",
+              "conflicts of interest",
+              "official decisions"
+            ],
+            "createdAt": "2026-09-23",
+            "updatedAt": "2026-11-03"
+          },
+          "after": {
+            "id": "pay-to-play-corruption",
+            "title": "Pay-to-play & corruption",
+            "presentation": "report-guide",
+            "description": "Follow money, access and official decisions across the report: family businesses, diplomatic interests, foreign-state revenue, pardons and the records connecting them.",
+            "categoryIds": [
+              "financial-history",
+              "institutions"
+            ],
+            "entityIds": [
+              "TRUMP",
+              "WLF",
+              "DONALD_TRUMP_JR",
+              "ERIC_TRUMP",
+              "KUSHNER",
+              "WITKOFF",
+              "ZACH_WITKOFF",
+              "ALT5",
+              "TRUST",
+              "ZHAO",
+              "CAPITAL_1789",
+              "TMTG",
+              "FREEDOM_250_LLC",
+              "CHEVRON_USA",
+              "RTX_CORP",
+              "UMAR_KREMLEV",
+              "SAMUEL_BENJAMIN_BANKMAN_FRIED",
+              "DOJ",
+              "ANDEAN_MEDJEDOVIC",
+              "JM_BURKMAN_ASSOCIATES_LLC",
+              "ELIZABETH_STINEBAUGH",
+              "MEGAN_MILLER",
+              "CHRISTINA_LASSITER",
+              "CHECKMATE_GOVERNMENT_RELATIONS",
+              "BINANCE_HOLDINGS_LTD",
+              "CHARLES_MCDOWELL",
+              "ADMINISTRATION_PERSONNEL",
+              "MUSK",
+              "MIKE_DAVIS",
+              "ZACHARY_JOHN_CZUBAK",
+              "PATRICK_THOMAS_FLEMING",
+              "MICHAEL_WAYNE_HANZUK_II",
+              "ARM_RIPPIN_TOYS_INC",
+              "WASILLA_CAMPAIGN_RALLY_2026_10_13",
+              "DAN_SULLIVAN",
+              "NICK_BEGICH",
+              "MACKENZIE_SCOTT_SPURLOCK",
+              "MO_STRATEGIES_INC",
+              "BLESSINGER_LEGAL_PLLC",
+              "EXECUTIVE_OFFICE_OF_THE_PRESIDENT",
+              "BORIS_EPSHTEYN",
+              "REPUBLIC_OF_SRPSKA",
+              "CONTINENTAL_STRATEGY_LLC",
+              "WALKER_BARRETT",
+              "JARROD_AGEN",
+              "RICHARD_WALTERS",
+              "JAMES_BLAIR",
+              "TRUMP_PRESIDENTIAL_LIBRARY",
+              "CHRIS_LACIVITA",
+              "MICHAEL_DEAN_COHEN",
+              "GHISLAINE_MAXWELL",
+              "JOHN_DOUGHERTY",
+              "DANIEL_PELLICCIOTTI",
+              "LOU_BARLETTA",
+              "RICK_SANTORUM",
+              "GEORGE_BOCHETTO",
+              "TREVOR_MILTON",
+              "MAHA_ALLIANCE_C00888172",
+              "TRUMP_47_COMMITTEE_C00867937",
+              "RICHARD_BLUMENTHAL",
+              "PETER_EDWARD_ROSE"
+            ],
+            "reportLinks": [
+              {
+                "label": "The Money: the profit architecture",
+                "href": "/#the-money-the-profit-architecture"
+              },
+              {
+                "label": "Chapter C: the family crypto empire",
+                "href": "/#chapter-c-the-family-crypto-empire-wlfi-trump-usd1-and-the-r"
+              },
+              {
+                "label": "Chapter C-2: the crypto apparatus",
+                "href": "/#chapter-c-2-the-crypto-apparatus-a-forensic-ledger-september"
+              },
+              {
+                "label": "Chapter D: the envoy economy",
+                "href": "/#chapter-d-the-envoy-economy-kushner-the-witkoffs-and-diploma"
+              },
+              {
+                "label": "Chapter E: foreign-state revenue",
+                "href": "/#chapter-e-foreign-state-revenue-the-jet-the-gulf-and-the-emo"
+              },
+              {
+                "label": "Chapter E-2: the Qatar file",
+                "href": "/#chapter-e-2-the-qatar-file-a-security-guarantee-a-jet-a-reso"
+              },
+              {
+                "label": "Chapter E-3: the Argentina channel",
+                "href": "/#chapter-e-3-the-argentina-channel-a-40-billion-bailout-and-a"
+              },
+              {
+                "label": "Chapter F: the pardon and access market",
+                "href": "/#chapter-f-the-pardon-and-access-market"
+              },
+              {
+                "label": "Chapter G: war finance",
+                "href": "/#chapter-g-war-finance-prediction-markets-defense-portfolios-"
+              },
+              {
+                "label": "Chapter G-2: five follow-the-money streams",
+                "href": "/#chapter-g-2-five-follow-the-money-streams"
+              },
+              {
+                "label": "Chapter I: what the money architecture adds up to",
+                "href": "/#chapter-i-the-sum-what-the-money-architecture-adds-up-to"
+              }
+            ],
+            "researchQuestions": [
+              "Who paid whom, through which legal entity, and when?",
+              "Which access, appointment, pardon, contract or policy decision followed, and what do the original records establish?",
+              "What evidence connects a payment or financial interest to an official act, and what alternative explanations or denials must be tested?",
+              "Which earlier cases and cross-report connections help explain the consequences and the next records to investigate?"
+            ],
+            "status": "active",
+            "keywords": [
+              "pay-to-play",
+              "corruption",
+              "payments",
+              "access",
+              "pardons",
+              "foreign-state revenue",
+              "conflicts of interest",
+              "official decisions"
+            ],
+            "createdAt": "2026-09-23",
+            "updatedAt": "2026-11-29"
+          },
+          "reason": "Add source-reviewed ordinary service, intermediary, MOU and official grant entities; preserve historical records."
+        }
+      ],
+      "topicIds": [
+        "executive-authority",
+        "ownership-disclosures",
+        "technology-infrastructure",
+        "trump-later-financing",
+        "pay-to-play-corruption"
+      ],
+      "summary": "Original records support dated paid service, consortium administration, reported MOU and pardon relationships.",
+      "claimIds": [
+        "nov29-alliance-retainer",
+        "nov29-doe-intermediary",
+        "nov29-doe-openai-mou",
+        "nov29-rose-grant",
+        "nov29-phang-finding",
+        "nov29-california-finding",
+        "nov29-sd4-finding",
+        "nov29-thurston-finding",
+        "nov29-germany-finding",
+        "nov29-ofac-finding",
+        "nov29-detention-finding",
+        "nov29-g17-finding",
+        "nov29-king-accounting"
+      ],
+      "pathIds": []
     }
   ],
   "networkPaths": [
@@ -21542,6 +22923,18 @@
         "The node — where the architectures touch"
       ],
       "href": "/#u-week-20261122"
+    },
+    {
+      "id": "u-week-20261129",
+      "title": "November 29 interval — researched November 29",
+      "level": 4,
+      "scope": "current",
+      "dateContext": "",
+      "parents": [
+        "The Record Since July 19",
+        "The node — where the architectures touch"
+      ],
+      "href": "/#u-week-20261129"
     },
     {
       "id": "u-corrections",
@@ -23310,6 +24703,78 @@
       "href": "/#b-4-new-this-edition"
     },
     {
+      "id": "brief-2026-11-29-the-lede",
+      "title": "The lede",
+      "level": 2,
+      "scope": "brief",
+      "dateContext": "Week ending 2026-11-29",
+      "parents": [],
+      "href": "/#brief-2026-11-29-the-lede"
+    },
+    {
+      "id": "brief-2026-11-29-architecture-i-the-family-money",
+      "title": "Architecture I — The family money",
+      "level": 2,
+      "scope": "brief",
+      "dateContext": "Week ending 2026-11-29",
+      "parents": [],
+      "href": "/#brief-2026-11-29-architecture-i-the-family-money"
+    },
+    {
+      "id": "brief-2026-11-29-architecture-ii-executive-power",
+      "title": "Architecture II — Executive power",
+      "level": 2,
+      "scope": "brief",
+      "dateContext": "Week ending 2026-11-29",
+      "parents": [],
+      "href": "/#brief-2026-11-29-architecture-ii-executive-power"
+    },
+    {
+      "id": "brief-2026-11-29-architecture-iii-the-wars-and-the-count",
+      "title": "Architecture III — The wars and the count",
+      "level": 2,
+      "scope": "brief",
+      "dateContext": "Week ending 2026-11-29",
+      "parents": [],
+      "href": "/#brief-2026-11-29-architecture-iii-the-wars-and-the-count"
+    },
+    {
+      "id": "brief-2026-11-29-the-node-where-the-architectures-touch",
+      "title": "The node where the architectures touch",
+      "level": 2,
+      "scope": "brief",
+      "dateContext": "Week ending 2026-11-29",
+      "parents": [],
+      "href": "/#brief-2026-11-29-the-node-where-the-architectures-touch"
+    },
+    {
+      "id": "brief-2026-11-29-what-would-change-the-tier",
+      "title": "What would change the tier",
+      "level": 2,
+      "scope": "brief",
+      "dateContext": "Week ending 2026-11-29",
+      "parents": [],
+      "href": "/#brief-2026-11-29-what-would-change-the-tier"
+    },
+    {
+      "id": "brief-2026-11-29-rejected-below-b-with-reasons",
+      "title": "Rejected below [B], with reasons",
+      "level": 2,
+      "scope": "brief",
+      "dateContext": "Week ending 2026-11-29",
+      "parents": [],
+      "href": "/#brief-2026-11-29-rejected-below-b-with-reasons"
+    },
+    {
+      "id": "brief-2026-11-29-next-week-s-priorities",
+      "title": "Next week's priorities",
+      "level": 2,
+      "scope": "brief",
+      "dateContext": "Week ending 2026-11-29",
+      "parents": [],
+      "href": "/#brief-2026-11-29-next-week-s-priorities"
+    },
+    {
       "id": "brief-2026-11-22-the-lede",
       "title": "The lede",
       "level": 2,
@@ -24390,7 +25855,7 @@
       "href": "/#brief-2026-08-16-next-week-s-priorities"
     }
   ],
-  "reportCurrentThrough": "2026-11-22",
+  "reportCurrentThrough": "2026-11-29",
   "briefs": [
     {
       "date": "2026-08-16",
@@ -24451,6 +25916,10 @@
     {
       "date": "2026-11-22",
       "url": "/briefs/2026-11-22.html"
+    },
+    {
+      "date": "2026-11-29",
+      "url": "/briefs/2026-11-29.html"
     }
   ]
 }
