@@ -1095,6 +1095,96 @@
       "sub": "Federal pardon · November 20, 2026",
       "flag": "",
       "core": false
+    },
+    "COINBASE_CREDIT": {
+      "x": 3250,
+      "y": 400,
+      "r": 48,
+      "name": "Coinbase Credit, Inc.",
+      "sub": "TMTG cash lender",
+      "flag": "",
+      "core": false
+    },
+    "BLOCKCHAIN_BVI_II": {
+      "x": 3450,
+      "y": 700,
+      "r": 48,
+      "name": "Blockchain.com (BVI) II Limited",
+      "sub": "TMTG cash lender",
+      "flag": "",
+      "core": false
+    },
+    "DOLOMITE": {
+      "x": -950,
+      "y": 1550,
+      "r": 48,
+      "name": "Dolomite",
+      "sub": "Platform identified in corrected filing",
+      "flag": "",
+      "core": false
+    },
+    "EPSTEIN_ESTATE": {
+      "x": 3150,
+      "y": 1900,
+      "r": 48,
+      "name": "Estate of Jeffrey E. Epstein",
+      "sub": "Ward settlement obligor",
+      "flag": "",
+      "core": false
+    },
+    "WARD_SETTLEMENT": {
+      "x": 3450,
+      "y": 2200,
+      "r": 48,
+      "name": "Ward settlement account",
+      "sub": "$35m obligation · funding unmeasured",
+      "flag": "",
+      "core": false
+    },
+    "KORY_WILLIS": {
+      "x": -2500,
+      "y": 2300,
+      "r": 48,
+      "name": "Kory B. Willis",
+      "sub": "PPEI president · DOJ case account",
+      "flag": "",
+      "core": false
+    },
+    "PPEI": {
+      "x": -1300,
+      "y": 2600,
+      "r": 48,
+      "name": "Power Performance Enterprises, Inc.",
+      "sub": "DOJ-listed December 2 pardon",
+      "flag": "",
+      "core": false
+    },
+    "ALICE_JOHNSON": {
+      "x": -1400,
+      "y": 3100,
+      "r": 48,
+      "name": "Alice Johnson",
+      "sub": "Named clemency supporter · 2020",
+      "flag": "",
+      "core": false
+    },
+    "PAM_BONDI": {
+      "x": -1000,
+      "y": 3400,
+      "r": 48,
+      "name": "Pam Bondi",
+      "sub": "Named clemency supporter · 2020",
+      "flag": "",
+      "core": false
+    },
+    "JUDITH_NEGRON": {
+      "x": -1600,
+      "y": 3500,
+      "r": 48,
+      "name": "Judith Negron",
+      "sub": "Historical clemency support · new listed grant",
+      "flag": "",
+      "core": false
     }
   },
   "edges": [
@@ -2117,6 +2207,60 @@
       "PETER_EDWARD_ROSE",
       "A",
       "Federal pardon · Nov 20, 2026"
+    ],
+    [
+      "COINBASE_CREDIT",
+      "TMTG",
+      "A",
+      "Reported $250m cash loan · Nov 30"
+    ],
+    [
+      "BLOCKCHAIN_BVI_II",
+      "TMTG",
+      "A",
+      "Reported $200m cash loan · Nov 30"
+    ],
+    [
+      "CONCRETE",
+      "DOLOMITE",
+      "A",
+      "Issuer-reported platform use · Dec 1"
+    ],
+    [
+      "EPSTEIN_ESTATE",
+      "WARD_SETTLEMENT",
+      "A",
+      "$35m settlement obligation · Dec 2"
+    ],
+    [
+      "KORY_WILLIS",
+      "PPEI",
+      "A",
+      "President · DOJ account, Dec 2024"
+    ],
+    [
+      "TRUMP",
+      "KORY_WILLIS",
+      "A",
+      "DOJ-listed pardon · Dec 2, 2026"
+    ],
+    [
+      "TRUMP",
+      "PPEI",
+      "A",
+      "DOJ-listed pardon · Dec 2, 2026"
+    ],
+    [
+      "ALICE_JOHNSON",
+      "JUDITH_NEGRON",
+      "A",
+      "Clemency support · WH account, 2020"
+    ],
+    [
+      "PAM_BONDI",
+      "JUDITH_NEGRON",
+      "A",
+      "Clemency support · WH account, 2020"
     ]
   ]
 }

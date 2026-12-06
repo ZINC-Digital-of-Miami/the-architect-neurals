@@ -254,6 +254,11 @@ def build_research(root, dist, render_page):
         if claim_records:
             connections += '<ul class="question-list">' + "".join(
                 f'<li><a href="/synthesis.html#claim-{esc(claim["id"])}">{esc(claim["text"])}</a>'
+                + ('<p class="record-context"><strong>Superseded record.</strong> '
+                   + ' '.join(f'<a href="/synthesis.html#claim-{esc(successor["id"])}">Read the replacement record.</a>'
+                              for successor in data["claims"] if successor.get("supersedes") == claim["id"])
+                   + '</p>' if claim["status"] == "superseded" else '')
+                +
                 f'<p class="record-context">{esc(claim["context"])}</p></li>' for claim in claim_records) + '</ul>'
         connections += source_links(relation["sourceIds"])
         if relation.get("reportHref"):
