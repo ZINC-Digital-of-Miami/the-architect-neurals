@@ -1185,6 +1185,51 @@
       "sub": "Historical clemency support · new listed grant",
       "flag": "",
       "core": false
+    },
+    "COREY_CAPLAN": {
+      "x": -2500,
+      "y": 3900,
+      "r": 48,
+      "name": "COREY CAPLAN",
+      "sub": "WLF CTO disclosure · Dolomite co-founder attribution",
+      "core": false,
+      "flag": ""
+    },
+    "EVERLAW": {
+      "x": -2050,
+      "y": 3900,
+      "r": 48,
+      "name": "EVERLAW",
+      "sub": "DOJ review platform · sworn December 10 account",
+      "core": false,
+      "flag": ""
+    },
+    "SHANTRELL_COLLIER": {
+      "x": -1600,
+      "y": 3900,
+      "r": 48,
+      "name": "SHANTRELL COLLIER",
+      "sub": "DOJ CIO · since February 17, 2026 per declaration",
+      "core": false,
+      "flag": ""
+    },
+    "ULRICH_SIEGMUND": {
+      "x": -1150,
+      "y": 3900,
+      "r": 48,
+      "name": "ULRICH SIEGMUND",
+      "sub": "AfD · elected minister-president December 8, 2026",
+      "core": false,
+      "flag": ""
+    },
+    "SAXONY_ANHALT_GOVERNMENT": {
+      "x": -700,
+      "y": 3900,
+      "r": 48,
+      "name": "SAXONY-ANHALT",
+      "sub": "State executive · distinct from federal government",
+      "core": false,
+      "flag": ""
     }
   },
   "edges": [
@@ -2261,6 +2306,48 @@
       "JUDITH_NEGRON",
       "A",
       "Clemency support · WH account, 2020"
+    ],
+    [
+      "COREY_CAPLAN",
+      "WLF",
+      "A",
+      "CTO · company Gold Paper, observed Dec 13"
+    ],
+    [
+      "COREY_CAPLAN",
+      "DOLOMITE",
+      "A",
+      "Co-founder · Dolomite account, Oct 2022"
+    ],
+    [
+      "WLF",
+      "DOLOMITE",
+      "A",
+      "Markets infrastructure · provider account, Jan 2026"
+    ],
+    [
+      "DOJ",
+      "EVERLAW",
+      "A",
+      "Review platform use · sworn Dec 10 account"
+    ],
+    [
+      "SHANTRELL_COLLIER",
+      "DOJ",
+      "A",
+      "CIO since Feb 17 · sworn Dec 10 account"
+    ],
+    [
+      "ULRICH_SIEGMUND",
+      "AFD",
+      "A",
+      "Party affiliation · parliament, Dec 8"
+    ],
+    [
+      "ULRICH_SIEGMUND",
+      "SAXONY_ANHALT_GOVERNMENT",
+      "A",
+      "Elected minister-president · Dec 8, 2026"
     ]
   ]
 }

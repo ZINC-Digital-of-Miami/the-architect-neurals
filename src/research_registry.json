@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-13",
   "categories": [
     {
       "id": "financial-history",
@@ -93,12 +93,18 @@
         "TRUMP",
         "MUSK",
         "WEIDEL",
-        "VANCE"
+        "VANCE",
+        "ULRICH_SIEGMUND",
+        "SAXONY_ANHALT_GOVERNMENT"
       ],
       "reportLinks": [
         {
           "label": "Historical lens",
           "href": "/#the-historical-lens-retained-in-full"
+        },
+        {
+          "href": "/briefs/2026-12-13.html",
+          "label": "December 13 weekly brief"
         }
       ],
       "researchQuestions": [
@@ -117,7 +123,7 @@
         "Deutschland"
       ],
       "createdAt": "2026-09-08",
-      "updatedAt": "2026-09-08"
+      "updatedAt": "2026-12-13"
     },
     {
       "id": "iran-us-decisions",
@@ -203,6 +209,10 @@
         {
           "label": "Report: institutions",
           "href": "/#the-crown-the-architecture-of-power"
+        },
+        {
+          "href": "/briefs/2026-12-13.html",
+          "label": "December 13 weekly brief"
         }
       ],
       "researchQuestions": [
@@ -220,7 +230,7 @@
         "campaign finance"
       ],
       "createdAt": "2026-09-08",
-      "updatedAt": "2026-11-04"
+      "updatedAt": "2026-12-13"
     },
     {
       "id": "executive-authority",
@@ -279,12 +289,21 @@
         "PPEI",
         "ALICE_JOHNSON",
         "PAM_BONDI",
-        "JUDITH_NEGRON"
+        "JUDITH_NEGRON",
+        "EVERLAW",
+        "SHANTRELL_COLLIER",
+        "AFD",
+        "ULRICH_SIEGMUND",
+        "SAXONY_ANHALT_GOVERNMENT"
       ],
       "reportLinks": [
         {
           "label": "The Crown",
           "href": "/#the-crown-the-architecture-of-power"
+        },
+        {
+          "href": "/briefs/2026-12-13.html",
+          "label": "December 13 weekly brief"
         }
       ],
       "researchQuestions": [
@@ -300,7 +319,7 @@
         "judicial"
       ],
       "createdAt": "2026-09-08",
-      "updatedAt": "2026-12-06"
+      "updatedAt": "2026-12-13"
     },
     {
       "id": "ownership-disclosures",
@@ -344,12 +363,17 @@
         "ALLIANCE_ADVISORS",
         "COINBASE_CREDIT",
         "BLOCKCHAIN_BVI_II",
-        "DOLOMITE"
+        "DOLOMITE",
+        "COREY_CAPLAN"
       ],
       "reportLinks": [
         {
           "label": "The Money",
           "href": "/#the-money-the-profit-architecture"
+        },
+        {
+          "href": "/briefs/2026-12-13.html",
+          "label": "December 13 weekly brief"
         }
       ],
       "researchQuestions": [
@@ -366,7 +390,7 @@
         "financing"
       ],
       "createdAt": "2026-09-08",
-      "updatedAt": "2026-12-06"
+      "updatedAt": "2026-12-13"
     },
     {
       "id": "digital-assets",
@@ -394,7 +418,8 @@
         "MEXC_GLOBAL",
         "COINBASE_CREDIT",
         "BLOCKCHAIN_BVI_II",
-        "DOLOMITE"
+        "DOLOMITE",
+        "COREY_CAPLAN"
       ],
       "reportLinks": [
         {
@@ -412,6 +437,10 @@
         {
           "label": "The Money",
           "href": "/#the-money-the-profit-architecture"
+        },
+        {
+          "href": "/briefs/2026-12-13.html",
+          "label": "December 13 weekly brief"
         }
       ],
       "researchQuestions": [
@@ -428,7 +457,7 @@
         "digital asset"
       ],
       "createdAt": "2026-09-08",
-      "updatedAt": "2026-12-06"
+      "updatedAt": "2026-12-13"
     },
     {
       "id": "information-media",
@@ -443,7 +472,10 @@
         "MUSK",
         "WEIDEL",
         "AFD",
-        "VANCE"
+        "VANCE",
+        "DOJ",
+        "EVERLAW",
+        "SHANTRELL_COLLIER"
       ],
       "reportLinks": [
         {
@@ -457,6 +489,10 @@
         {
           "label": "The Ideology",
           "href": "/#the-ideology-supremacy-politics-and-its-limits"
+        },
+        {
+          "href": "/briefs/2026-12-13.html",
+          "label": "December 13 weekly brief"
         }
       ],
       "researchQuestions": [
@@ -473,7 +509,7 @@
         "statement"
       ],
       "createdAt": "2026-09-08",
-      "updatedAt": "2026-09-08"
+      "updatedAt": "2026-12-13"
     },
     {
       "id": "enforcement-surveillance",
@@ -512,6 +548,10 @@
         {
           "label": "Current documentation",
           "href": "/#current-documentation-2025-july-2026"
+        },
+        {
+          "href": "/briefs/2026-12-13.html",
+          "label": "December 13 weekly brief"
         }
       ],
       "researchQuestions": [
@@ -528,7 +568,7 @@
         "Palantir"
       ],
       "createdAt": "2026-09-08",
-      "updatedAt": "2026-11-22"
+      "updatedAt": "2026-12-13"
     },
     {
       "id": "war-trade",
@@ -572,6 +612,10 @@
         {
           "label": "Current documentation",
           "href": "/#current-documentation-2025-july-2026"
+        },
+        {
+          "href": "/briefs/2026-12-13.html",
+          "label": "December 13 weekly brief"
         }
       ],
       "researchQuestions": [
@@ -588,7 +632,7 @@
         "authorization"
       ],
       "createdAt": "2026-09-08",
-      "updatedAt": "2026-09-08"
+      "updatedAt": "2026-12-13"
     },
     {
       "id": "civil-society",
@@ -603,7 +647,8 @@
         "TMTG",
         "MEREDITH_OROURKE",
         "NATIONAL_PARK_FOUNDATION",
-        "NATIONAL_PARK_SERVICE"
+        "NATIONAL_PARK_SERVICE",
+        "ICE"
       ],
       "reportLinks": [
         {
@@ -621,6 +666,10 @@
         {
           "label": "The honest assessment",
           "href": "/#the-honest-assessment"
+        },
+        {
+          "href": "/briefs/2026-12-13.html",
+          "label": "December 13 weekly brief"
         }
       ],
       "researchQuestions": [
@@ -636,7 +685,7 @@
         "institution"
       ],
       "createdAt": "2026-09-08",
-      "updatedAt": "2026-11-03"
+      "updatedAt": "2026-12-13"
     },
     {
       "id": "technology-infrastructure",
@@ -654,7 +703,12 @@
         "INCEPTION42",
         "OPENAI",
         "US_DOE",
-        "RTI_TECHWERX"
+        "RTI_TECHWERX",
+        "WLF",
+        "DOLOMITE",
+        "DOJ",
+        "EVERLAW",
+        "SHANTRELL_COLLIER"
       ],
       "reportLinks": [
         {
@@ -672,6 +726,10 @@
         {
           "label": "The Money",
           "href": "/#the-money-the-profit-architecture"
+        },
+        {
+          "href": "/briefs/2026-12-13.html",
+          "label": "December 13 weekly brief"
         }
       ],
       "researchQuestions": [
@@ -687,7 +745,7 @@
         "Stargate"
       ],
       "createdAt": "2026-09-08",
-      "updatedAt": "2026-11-29"
+      "updatedAt": "2026-12-13"
     },
     {
       "id": "historical-comparisons",
@@ -731,6 +789,10 @@
         {
           "label": "Permanent correction ledger",
           "href": "/#u-corrections"
+        },
+        {
+          "href": "/briefs/2026-12-13.html",
+          "label": "December 13 weekly brief"
         }
       ],
       "researchQuestions": [
@@ -746,7 +808,7 @@
         "accession"
       ],
       "createdAt": "2026-09-08",
-      "updatedAt": "2026-09-08"
+      "updatedAt": "2026-12-13"
     },
     {
       "id": "trump-later-financing",
@@ -924,6 +986,10 @@
         {
           "label": "Chapter I: what the money architecture adds up to",
           "href": "/#chapter-i-the-sum-what-the-money-architecture-adds-up-to"
+        },
+        {
+          "href": "/briefs/2026-12-13.html",
+          "label": "December 13 weekly brief"
         }
       ],
       "researchQuestions": [
@@ -944,7 +1010,7 @@
         "official decisions"
       ],
       "createdAt": "2026-09-23",
-      "updatedAt": "2026-12-06"
+      "updatedAt": "2026-12-13"
     }
   ],
   "sources": [
@@ -4464,6 +4530,124 @@
       "sourceType": "official_record",
       "publishedAt": "2020-12-22",
       "accessedAt": "2026-12-06"
+    },
+    {
+      "id": "dec13-gold",
+      "url": "https://static.worldlibertyfinancial.com/docs/gold-paper.pdf",
+      "title": "World Liberty Financial Gold Paper, pages 10 and 13",
+      "publisher": "World Liberty Financial",
+      "originId": "World Liberty Financial",
+      "sourceType": "corporate_statement",
+      "accessedAt": "2026-12-13"
+    },
+    {
+      "id": "dec13-dolomite-founder",
+      "url": "https://medium.com/dolomite-official/dolomite-integrates-chainlink-price-feeds-to-help-secure-collateral-calculations-c6ca2719dc28",
+      "title": "Dolomite Chainlink announcement identifying co-founder Corey Caplan",
+      "publisher": "Dolomite",
+      "originId": "Dolomite",
+      "sourceType": "corporate_statement",
+      "accessedAt": "2026-12-13",
+      "publishedAt": "2022-10-20"
+    },
+    {
+      "id": "dec13-markets",
+      "url": "https://medium.com/dolomite-official/dolomite-chosen-to-power-world-liberty-markets-41a040f5eb23",
+      "title": "Dolomite chosen to power World Liberty Markets",
+      "publisher": "Dolomite",
+      "originId": "Dolomite",
+      "sourceType": "corporate_statement",
+      "accessedAt": "2026-12-13",
+      "publishedAt": "2026-01-12"
+    },
+    {
+      "id": "dec13-phang",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.291779/gov.uscourts.dcd.291779.73.1.pdf",
+      "title": "Collier declaration in Phang v Blanche, ECF 73-1",
+      "publisher": "United States Department of Justice",
+      "originId": "United States Department of Justice",
+      "sourceType": "court",
+      "accessedAt": "2026-12-13",
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "id": "dec13-phang-status",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.291779/gov.uscourts.dcd.291779.73.0.pdf",
+      "title": "DOJ status report in Phang v Blanche, ECF 73",
+      "publisher": "United States Department of Justice",
+      "originId": "United States Department of Justice",
+      "sourceType": "court",
+      "accessedAt": "2026-12-13",
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "id": "dec13-siegmund",
+      "url": "https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident",
+      "title": "Ulrich Siegmund elected minister-president",
+      "publisher": "Landtag Sachsen-Anhalt",
+      "originId": "Landtag Sachsen-Anhalt",
+      "sourceType": "official_record",
+      "accessedAt": "2026-12-13",
+      "publishedAt": "2026-12-08"
+    },
+    {
+      "id": "dec13-aifc",
+      "url": "https://www.sec.gov/Archives/edgar/data/862861/000149315226055736/form8-k.htm",
+      "title": "AI Financial December 8 reverse split report",
+      "publisher": "AI Financial",
+      "originId": "AI Financial",
+      "sourceType": "corporate_filing",
+      "accessedAt": "2026-12-13",
+      "publishedAt": "2026-12-08"
+    },
+    {
+      "id": "dec13-baker",
+      "url": "https://www.justice.gov/pardon/media/1476036/dl?inline=",
+      "title": "Beverly Allen Baker signed commutation instrument",
+      "publisher": "President of the United States",
+      "originId": "President of the United States",
+      "sourceType": "official_record",
+      "accessedAt": "2026-12-13",
+      "publishedAt": "2026-12-02"
+    },
+    {
+      "id": "dec13-gao",
+      "url": "https://files.gao.gov/reports/GAO-27-108039/index.html",
+      "title": "GAO detention health oversight report",
+      "publisher": "Government Accountability Office",
+      "originId": "Government Accountability Office",
+      "sourceType": "official_record",
+      "accessedAt": "2026-12-13",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "id": "dec13-cpi",
+      "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "title": "November 2026 CPI release USDL 26-1764",
+      "publisher": "Bureau of Labor Statistics",
+      "originId": "Bureau of Labor Statistics",
+      "sourceType": "official_record",
+      "accessedAt": "2026-12-13",
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "id": "dec13-pierce",
+      "url": "https://www.piercecountywa.gov/DocumentCenter/View/163044/Final-Report-for-Web-12_7_2026",
+      "title": "Pierce County final recount report",
+      "publisher": "Pierce County",
+      "originId": "Pierce County",
+      "sourceType": "official_record",
+      "accessedAt": "2026-12-13",
+      "publishedAt": "2026-12-07"
+    },
+    {
+      "id": "dec13-minnesota",
+      "url": "https://www.sos.mn.gov/elections-voting/election-results/2026/2026-general-election-results/2026-state-recounts/",
+      "title": "Minnesota 2026 state recount status",
+      "publisher": "Minnesota Secretary of State",
+      "originId": "Minnesota Secretary of State",
+      "sourceType": "official_record",
+      "accessedAt": "2026-12-13"
     }
   ],
   "claims": [
@@ -9216,6 +9400,213 @@
       "reviewedAt": "2026-12-06",
       "recordType": "Original official statement inspected",
       "status": "documented"
+    },
+    {
+      "id": "dec13-caplan-roles",
+      "text": "WLF Gold Paper names Corey Caplan chief technology officer; Dolomite identified him as a co-founder in 2022.",
+      "context": "Separate corporate self-descriptions. The Gold Paper supporting-team disclaimer says descriptive titles do not establish director, officer or employee relationships; Caplan’s CTO label is not proof of a legal officer or employment status. Undated Gold Paper observed December 13 is not a new appointment. No ownership percentage or Concrete ownership established; C-020 remains controlling.",
+      "sourceIds": [
+        "dec13-gold",
+        "dec13-dolomite-founder"
+      ],
+      "topicIds": [
+        "digital-assets",
+        "ownership-disclosures"
+      ],
+      "entityIds": [
+        "COREY_CAPLAN",
+        "WLF",
+        "DOLOMITE"
+      ],
+      "reviewedAt": "2026-12-13",
+      "recordType": "Original record inspected December 13, 2026",
+      "status": "documented"
+    },
+    {
+      "id": "dec13-markets-provider",
+      "text": "Dolomite announced January 12, 2026 that it was chosen to power World Liberty Markets.",
+      "context": "Provider statement supports infrastructure role, not disclosed contract value, ownership or actual collateral balances. Historical event newly inspected December 13.",
+      "sourceIds": [
+        "dec13-markets"
+      ],
+      "topicIds": [
+        "digital-assets",
+        "technology-infrastructure"
+      ],
+      "entityIds": [
+        "WLF",
+        "DOLOMITE"
+      ],
+      "reviewedAt": "2026-12-13",
+      "recordType": "Original record inspected December 13, 2026",
+      "status": "documented",
+      "eventDate": "2026-01-12"
+    },
+    {
+      "id": "dec13-doj-platform",
+      "text": "Collier states she has been DOJ CIO since February 17, 2026 and that OCIO operates and maintains the Everlaw review platform.",
+      "context": "December 10 sworn agency account; platform use does not establish procurement price, ownership or impropriety. Automated language identification and translation assist responsiveness review.",
+      "sourceIds": [
+        "dec13-phang"
+      ],
+      "topicIds": [
+        "executive-authority",
+        "technology-infrastructure",
+        "information-media"
+      ],
+      "entityIds": [
+        "DOJ",
+        "EVERLAW",
+        "SHANTRELL_COLLIER"
+      ],
+      "reviewedAt": "2026-12-13",
+      "recordType": "Original record inspected December 13, 2026",
+      "status": "documented",
+      "eventDate": "2026-12-10"
+    },
+    {
+      "id": "dec13-phang-progress",
+      "text": "DOJ reports 12,382 imported documents, 8,880 attachment groups, 9,075 foreign-language records and 7,296 records viewed, including 6,251 foreign-language records of which 5,724 were responsive.",
+      "context": "Different denominators; sworn self-report not independent audit or publication count. No anticipated publication start. January 11 proposed next update is a request, not court order.",
+      "sourceIds": [
+        "dec13-phang",
+        "dec13-phang-status"
+      ],
+      "topicIds": [
+        "executive-authority",
+        "information-media"
+      ],
+      "entityIds": [
+        "DOJ"
+      ],
+      "reviewedAt": "2026-12-13",
+      "recordType": "Original record inspected December 13, 2026",
+      "status": "documented",
+      "eventDate": "2026-12-10"
+    },
+    {
+      "id": "dec13-siegmund-election",
+      "text": "The Saxony-Anhalt parliament reports AfD politician Ulrich Siegmund elected minister-president on the second ballot with 44 votes, against a required 42.",
+      "context": "First ballot 41; second ballot election and oath are state institutional actions. Secret ballot does not identify individual supporters or establish federal control.",
+      "sourceIds": [
+        "dec13-siegmund"
+      ],
+      "topicIds": [
+        "germany-afd",
+        "executive-authority"
+      ],
+      "entityIds": [
+        "AFD",
+        "ULRICH_SIEGMUND",
+        "SAXONY_ANHALT_GOVERNMENT"
+      ],
+      "reviewedAt": "2026-12-13",
+      "recordType": "Original record inspected December 13, 2026",
+      "status": "documented",
+      "eventDate": "2026-12-08"
+    },
+    {
+      "id": "dec13-aifc-split",
+      "text": "AI Financial reports a one-for-forty reverse split effective for trading December 10, with proportional authorized common-share reduction and fractional entitlements rounded up.",
+      "context": "Issuer filing, not independent transfer-agent reconciliation or exchange compliance determination. Preferred authorized, issued and outstanding counts unchanged; conversion rights adjusted by the reverse-split ratio; no inference of new funding.",
+      "sourceIds": [
+        "dec13-aifc"
+      ],
+      "topicIds": [
+        "ownership-disclosures",
+        "digital-assets"
+      ],
+      "entityIds": [
+        "ALT5"
+      ],
+      "reviewedAt": "2026-12-13",
+      "recordType": "Original record inspected December 13, 2026",
+      "status": "documented",
+      "eventDate": "2026-12-10"
+    },
+    {
+      "id": "dec13-baker-instrument",
+      "text": "The signed December 2 Beverly Allen Baker commutation directs release and specifies time served with no further fines, restitution, probation or other conditions.",
+      "context": "Operative executive instrument newly inspected December 13; does not establish actual release time, a paid advocate or an exchange.",
+      "sourceIds": [
+        "dec13-baker"
+      ],
+      "topicIds": [
+        "executive-authority",
+        "pay-to-play-corruption"
+      ],
+      "entityIds": [],
+      "reviewedAt": "2026-12-13",
+      "recordType": "Original record inspected December 13, 2026",
+      "status": "documented",
+      "eventDate": "2026-12-02"
+    },
+    {
+      "id": "dec13-gao-response",
+      "text": "GAO records DHS agreeing with four detention-health recommendations and disagreeing with three.",
+      "context": "December 3 audit newly inspected. DHS invokes external oversight, staffing variation and existing controls; GAO maintains verification and assessment concerns. Seven facilities and 36 interviews are not nationally generalizable. Different cost and population observation windows remain separate.",
+      "sourceIds": [
+        "dec13-gao"
+      ],
+      "topicIds": [
+        "enforcement-surveillance",
+        "civil-society"
+      ],
+      "entityIds": [
+        "ICE"
+      ],
+      "reviewedAt": "2026-12-13",
+      "recordType": "Original record inspected December 13, 2026",
+      "status": "documented",
+      "eventDate": "2026-12-03"
+    },
+    {
+      "id": "dec13-cpi-observation",
+      "text": "BLS reports November CPI-U down 0.1 percent seasonally adjusted monthly and up 3.7 percent unadjusted annually; core up 0.2 percent monthly and 2.9 percent annually.",
+      "context": "Release December 10, observation November. FRED route traced to BLS original; test-like route rejected. No war or tariff causal attribution.",
+      "sourceIds": [
+        "dec13-cpi"
+      ],
+      "topicIds": [
+        "war-trade",
+        "corrections-provenance"
+      ],
+      "entityIds": [],
+      "reviewedAt": "2026-12-13",
+      "recordType": "Original record inspected December 13, 2026",
+      "status": "documented",
+      "eventDate": "2026-12-10"
+    },
+    {
+      "id": "dec13-pierce-recount",
+      "text": "Pierce County final recount report records 28,543 Strickling votes and 28,464 Jacobsen votes, a 79-vote margin across 58,355 ballots.",
+      "context": "Local contest; report distinguishes missed visual review from machine error. No national election inference.",
+      "sourceIds": [
+        "dec13-pierce"
+      ],
+      "topicIds": [
+        "us-midterms"
+      ],
+      "entityIds": [],
+      "reviewedAt": "2026-12-13",
+      "recordType": "Original record inspected December 13, 2026",
+      "status": "documented",
+      "eventDate": "2026-12-07"
+    },
+    {
+      "id": "dec13-minnesota-next",
+      "text": "Minnesota official recount page schedules a December 14, 1:30 p.m. CT SD4 recanvass concerning a typographical error after the December 8 review.",
+      "context": "Future meeting at cutoff. Signed certification and exact correction not inspected; no changed winner inferred.",
+      "sourceIds": [
+        "dec13-minnesota"
+      ],
+      "topicIds": [
+        "us-midterms"
+      ],
+      "entityIds": [],
+      "reviewedAt": "2026-12-13",
+      "recordType": "Original record inspected December 13, 2026",
+      "status": "documented"
     }
   ],
   "comparisons": [
@@ -9711,6 +10102,36 @@
       "lastCheckedAt": "2026-12-06",
       "outcome": "Issuer correction, reported loans, amended effective date, appellate consolidation and settlement approval inspected; paid clemency advocacy not established.",
       "nextCheck": "Concrete instruments/date/ownership; lender and trustee receipts; final Alliance fees; Phang Dec10 declaration; signed clemency warrants and2026 advocate/payment records; settlement funding; Dec7/8 certifications; MEXC final Federal Register amendment."
+    },
+    {
+      "id": "dec13-execution-and-relationships",
+      "topicIds": [
+        "civil-society",
+        "corrections-provenance",
+        "digital-assets",
+        "enforcement-surveillance",
+        "executive-authority",
+        "germany-afd",
+        "information-media",
+        "ownership-disclosures",
+        "pay-to-play-corruption",
+        "technology-infrastructure",
+        "us-midterms",
+        "war-trade"
+      ],
+      "sourceIds": [
+        "dec13-phang",
+        "dec13-baker",
+        "dec13-minnesota",
+        "dec13-markets",
+        "dec13-gao"
+      ],
+      "question": "Which documented relationships acquire ownership, payment, advocacy or execution records?",
+      "status": "open",
+      "createdAt": "2026-12-13",
+      "lastCheckedAt": "2026-12-13",
+      "outcome": "Ordinary roles and infrastructure relationships documented; causal exchange, current paid clemency advocacy and execution receipts remain unestablished.",
+      "nextCheck": "Minnesota Dec14 recanvass; actual Phang order/publication; Baker release; settlement funding; platform contracts; current ownership and advocacy disclosures; named medical claims administrator."
     }
   ],
   "entities": [],
@@ -11020,6 +11441,83 @@
       ],
       "predicate": "reported_clemency_support",
       "reportHref": "/briefs/2026-12-06.html"
+    },
+    {
+      "mapEdgeIndex": 179,
+      "sourceIds": [
+        "dec13-gold"
+      ],
+      "claimIds": [
+        "dec13-caplan-roles"
+      ],
+      "predicate": "company_described_cto_title",
+      "reportHref": "/briefs/2026-12-13.html"
+    },
+    {
+      "mapEdgeIndex": 180,
+      "sourceIds": [
+        "dec13-dolomite-founder"
+      ],
+      "claimIds": [
+        "dec13-caplan-roles"
+      ],
+      "predicate": "reported_cofounder",
+      "reportHref": "/briefs/2026-12-13.html"
+    },
+    {
+      "mapEdgeIndex": 181,
+      "sourceIds": [
+        "dec13-markets"
+      ],
+      "claimIds": [
+        "dec13-markets-provider"
+      ],
+      "predicate": "reported_infrastructure_provider",
+      "reportHref": "/briefs/2026-12-13.html"
+    },
+    {
+      "mapEdgeIndex": 182,
+      "sourceIds": [
+        "dec13-phang"
+      ],
+      "claimIds": [
+        "dec13-doj-platform"
+      ],
+      "predicate": "uses_review_platform",
+      "reportHref": "/briefs/2026-12-13.html"
+    },
+    {
+      "mapEdgeIndex": 183,
+      "sourceIds": [
+        "dec13-phang"
+      ],
+      "claimIds": [
+        "dec13-doj-platform"
+      ],
+      "predicate": "serves_as_information_officer",
+      "reportHref": "/briefs/2026-12-13.html"
+    },
+    {
+      "mapEdgeIndex": 184,
+      "sourceIds": [
+        "dec13-siegmund"
+      ],
+      "claimIds": [
+        "dec13-siegmund-election"
+      ],
+      "predicate": "party_affiliation",
+      "reportHref": "/briefs/2026-12-13.html"
+    },
+    {
+      "mapEdgeIndex": 185,
+      "sourceIds": [
+        "dec13-siegmund"
+      ],
+      "claimIds": [
+        "dec13-siegmund-election"
+      ],
+      "predicate": "elected_minister_president",
+      "reportHref": "/briefs/2026-12-13.html"
     }
   ],
   "feedback": [
@@ -11495,6 +11993,19 @@
         "ownership-disclosures"
       ],
       "reason": "Direct SEC requests returned403; accessible original web records inspected. Do not infer absence or retry unchanged blocked routes."
+    },
+    {
+      "id": "dec13-rejected-inferences",
+      "decision": "reject",
+      "purpose": "evidence_review",
+      "reason": "Reject restored Concrete ownership, historical advocacy recast as 2026 representation, request treated as order, split treated as compliance, and unreconciled shipping entity matches.",
+      "topicIds": [
+        "ownership-disclosures",
+        "pay-to-play-corruption",
+        "executive-authority",
+        "war-trade"
+      ],
+      "date": "2026-12-13"
     }
   ],
   "topicProposals": [],
@@ -22800,6 +23311,1635 @@
             "reportHref": "/topics/ownership-disclosures.html#claim-nov15-concrete-services"
           },
           "reason": "Attach issuer correction wherever superseded Concrete context appears; preserve historical ownership edge and evidence."
+        }
+      ]
+    },
+    {
+      "id": "dec13-original-record-update",
+      "date": "2026-12-13",
+      "summary": "Named commercial, platform and state-office relationships; operative records and bounded measurement updates.",
+      "topicIds": [
+        "civil-society",
+        "corrections-provenance",
+        "digital-assets",
+        "enforcement-surveillance",
+        "executive-authority",
+        "germany-afd",
+        "information-media",
+        "ownership-disclosures",
+        "pay-to-play-corruption",
+        "technology-infrastructure",
+        "us-midterms",
+        "war-trade"
+      ],
+      "claimIds": [
+        "dec13-caplan-roles",
+        "dec13-markets-provider",
+        "dec13-doj-platform",
+        "dec13-phang-progress",
+        "dec13-siegmund-election",
+        "dec13-aifc-split",
+        "dec13-baker-instrument",
+        "dec13-gao-response",
+        "dec13-cpi-observation",
+        "dec13-pierce-recount",
+        "dec13-minnesota-next"
+      ],
+      "pathIds": [],
+      "changes": [
+        {
+          "collection": "topics",
+          "id": "germany-afd",
+          "before": {
+            "id": "germany-afd",
+            "title": "Germany / AfD",
+            "description": "Named statements, court findings, campaign materials and documented international contacts.",
+            "categoryIds": [
+              "campaigns",
+              "institutions",
+              "history"
+            ],
+            "entityIds": [
+              "AFD",
+              "AFD_THURINGIA",
+              "HOECKE",
+              "CHRUPALLA",
+              "MEUTHEN",
+              "LANZERATH",
+              "TRUMP",
+              "MUSK",
+              "WEIDEL",
+              "VANCE"
+            ],
+            "reportLinks": [
+              {
+                "label": "Historical lens",
+                "href": "/#the-historical-lens-retained-in-full"
+              }
+            ],
+            "researchQuestions": [
+              "Which conduct belongs to a named individual, a regional organization or the national party?",
+              "What evidence establishes explicit borrowing, contact or joint planning?",
+              "How do court findings, appeals and official statements differ in scope?"
+            ],
+            "status": "active",
+            "keywords": [
+              "AfD",
+              "Höcke",
+              "Hoecke",
+              "Weidel",
+              "Chrupalla",
+              "Germany",
+              "Deutschland"
+            ],
+            "createdAt": "2026-09-08",
+            "updatedAt": "2026-09-08"
+          },
+          "after": {
+            "id": "germany-afd",
+            "title": "Germany / AfD",
+            "description": "Named statements, court findings, campaign materials and documented international contacts.",
+            "categoryIds": [
+              "campaigns",
+              "institutions",
+              "history"
+            ],
+            "entityIds": [
+              "AFD",
+              "AFD_THURINGIA",
+              "HOECKE",
+              "CHRUPALLA",
+              "MEUTHEN",
+              "LANZERATH",
+              "TRUMP",
+              "MUSK",
+              "WEIDEL",
+              "VANCE",
+              "ULRICH_SIEGMUND",
+              "SAXONY_ANHALT_GOVERNMENT"
+            ],
+            "reportLinks": [
+              {
+                "label": "Historical lens",
+                "href": "/#the-historical-lens-retained-in-full"
+              },
+              {
+                "href": "/briefs/2026-12-13.html",
+                "label": "December 13 weekly brief"
+              }
+            ],
+            "researchQuestions": [
+              "Which conduct belongs to a named individual, a regional organization or the national party?",
+              "What evidence establishes explicit borrowing, contact or joint planning?",
+              "How do court findings, appeals and official statements differ in scope?"
+            ],
+            "status": "active",
+            "keywords": [
+              "AfD",
+              "Höcke",
+              "Hoecke",
+              "Weidel",
+              "Chrupalla",
+              "Germany",
+              "Deutschland"
+            ],
+            "createdAt": "2026-09-08",
+            "updatedAt": "2026-12-13"
+          },
+          "reason": "Append dated original-record claims and exact role identities while retaining prior research."
+        },
+        {
+          "collection": "topics",
+          "id": "us-midterms",
+          "before": {
+            "id": "us-midterms",
+            "title": "2026 U.S. midterms",
+            "description": "The November 3 election: attributed race calls, certification, congressional powers and the records connecting elections to clemency and oversight.",
+            "categoryIds": [
+              "institutions",
+              "campaigns"
+            ],
+            "entityIds": [
+              "USPS",
+              "TRUMP",
+              "ADMINISTRATION_PERSONNEL",
+              "MUSK",
+              "MIKE_DAVIS",
+              "ZACHARY_JOHN_CZUBAK",
+              "PATRICK_THOMAS_FLEMING",
+              "MICHAEL_WAYNE_HANZUK_II",
+              "ARM_RIPPIN_TOYS_INC",
+              "WASILLA_CAMPAIGN_RALLY_2026_10_13",
+              "DAN_SULLIVAN",
+              "NICK_BEGICH",
+              "MACKENZIE_SCOTT_SPURLOCK"
+            ],
+            "reportLinks": [
+              {
+                "label": "Mid Terms: November 3 results and institutional consequences",
+                "href": "/midterms.html"
+              },
+              {
+                "label": "Report: institutions",
+                "href": "/#the-crown-the-architecture-of-power"
+              }
+            ],
+            "researchQuestions": [
+              "Which election-administration rules are operative after rulings and appeals?",
+              "What do official campaign-finance records disclose?",
+              "Which results have been certified, and by which authority?"
+            ],
+            "status": "active",
+            "keywords": [
+              "midterms",
+              "FEC",
+              "election",
+              "ballot",
+              "certification",
+              "campaign finance"
+            ],
+            "createdAt": "2026-09-08",
+            "updatedAt": "2026-11-04"
+          },
+          "after": {
+            "id": "us-midterms",
+            "title": "2026 U.S. midterms",
+            "description": "The November 3 election: attributed race calls, certification, congressional powers and the records connecting elections to clemency and oversight.",
+            "categoryIds": [
+              "institutions",
+              "campaigns"
+            ],
+            "entityIds": [
+              "USPS",
+              "TRUMP",
+              "ADMINISTRATION_PERSONNEL",
+              "MUSK",
+              "MIKE_DAVIS",
+              "ZACHARY_JOHN_CZUBAK",
+              "PATRICK_THOMAS_FLEMING",
+              "MICHAEL_WAYNE_HANZUK_II",
+              "ARM_RIPPIN_TOYS_INC",
+              "WASILLA_CAMPAIGN_RALLY_2026_10_13",
+              "DAN_SULLIVAN",
+              "NICK_BEGICH",
+              "MACKENZIE_SCOTT_SPURLOCK"
+            ],
+            "reportLinks": [
+              {
+                "label": "Mid Terms: November 3 results and institutional consequences",
+                "href": "/midterms.html"
+              },
+              {
+                "label": "Report: institutions",
+                "href": "/#the-crown-the-architecture-of-power"
+              },
+              {
+                "href": "/briefs/2026-12-13.html",
+                "label": "December 13 weekly brief"
+              }
+            ],
+            "researchQuestions": [
+              "Which election-administration rules are operative after rulings and appeals?",
+              "What do official campaign-finance records disclose?",
+              "Which results have been certified, and by which authority?"
+            ],
+            "status": "active",
+            "keywords": [
+              "midterms",
+              "FEC",
+              "election",
+              "ballot",
+              "certification",
+              "campaign finance"
+            ],
+            "createdAt": "2026-09-08",
+            "updatedAt": "2026-12-13"
+          },
+          "reason": "Append dated original-record claims and exact role identities while retaining prior research."
+        },
+        {
+          "collection": "topics",
+          "id": "executive-authority",
+          "before": {
+            "id": "executive-authority",
+            "title": "Executive authority & courts",
+            "description": "Legal instruments, appointments, judicial review and observed implementation.",
+            "categoryIds": [
+              "institutions"
+            ],
+            "entityIds": [
+              "TRUMP",
+              "DOJ",
+              "SCOTUS",
+              "P2025",
+              "MUSK",
+              "SAMUEL_BENJAMIN_BANKMAN_FRIED",
+              "ANDEAN_MEDJEDOVIC",
+              "JM_BURKMAN_ASSOCIATES_LLC",
+              "ELIZABETH_STINEBAUGH",
+              "MEGAN_MILLER",
+              "CHRISTINA_LASSITER",
+              "ADMINISTRATION_PERSONNEL",
+              "MIKE_DAVIS",
+              "ZACHARY_JOHN_CZUBAK",
+              "PATRICK_THOMAS_FLEMING",
+              "MICHAEL_WAYNE_HANZUK_II",
+              "ARM_RIPPIN_TOYS_INC",
+              "WASILLA_CAMPAIGN_RALLY_2026_10_13",
+              "DAN_SULLIVAN",
+              "NICK_BEGICH",
+              "MACKENZIE_SCOTT_SPURLOCK",
+              "MO_STRATEGIES_INC",
+              "BLESSINGER_LEGAL_PLLC",
+              "EXECUTIVE_OFFICE_OF_THE_PRESIDENT",
+              "BORIS_EPSHTEYN",
+              "NATIONAL_PARK_SERVICE",
+              "FREEDOM_250_LLC",
+              "CONTINENTAL_STRATEGY_LLC",
+              "WALKER_BARRETT",
+              "JARROD_AGEN",
+              "RICHARD_WALTERS",
+              "JAMES_BLAIR",
+              "TRUMP_PRESIDENTIAL_LIBRARY",
+              "CHRIS_LACIVITA",
+              "MICHAEL_DEAN_COHEN",
+              "GHISLAINE_MAXWELL",
+              "JOHN_DOUGHERTY",
+              "DANIEL_PELLICCIOTTI",
+              "LOU_BARLETTA",
+              "RICK_SANTORUM",
+              "GEORGE_BOCHETTO",
+              "TREVOR_MILTON",
+              "PETER_EDWARD_ROSE",
+              "EPSTEIN_ESTATE",
+              "WARD_SETTLEMENT",
+              "KORY_WILLIS",
+              "PPEI",
+              "ALICE_JOHNSON",
+              "PAM_BONDI",
+              "JUDITH_NEGRON"
+            ],
+            "reportLinks": [
+              {
+                "label": "The Crown",
+                "href": "/#the-crown-the-architecture-of-power"
+              }
+            ],
+            "researchQuestions": [
+              "What is proposed, legally effective, stayed, appealed or implemented?",
+              "What records establish compliance with each operative order?"
+            ],
+            "status": "active",
+            "keywords": [
+              "executive order",
+              "injunction",
+              "court",
+              "appointment",
+              "judicial"
+            ],
+            "createdAt": "2026-09-08",
+            "updatedAt": "2026-12-06"
+          },
+          "after": {
+            "id": "executive-authority",
+            "title": "Executive authority & courts",
+            "description": "Legal instruments, appointments, judicial review and observed implementation.",
+            "categoryIds": [
+              "institutions"
+            ],
+            "entityIds": [
+              "TRUMP",
+              "DOJ",
+              "SCOTUS",
+              "P2025",
+              "MUSK",
+              "SAMUEL_BENJAMIN_BANKMAN_FRIED",
+              "ANDEAN_MEDJEDOVIC",
+              "JM_BURKMAN_ASSOCIATES_LLC",
+              "ELIZABETH_STINEBAUGH",
+              "MEGAN_MILLER",
+              "CHRISTINA_LASSITER",
+              "ADMINISTRATION_PERSONNEL",
+              "MIKE_DAVIS",
+              "ZACHARY_JOHN_CZUBAK",
+              "PATRICK_THOMAS_FLEMING",
+              "MICHAEL_WAYNE_HANZUK_II",
+              "ARM_RIPPIN_TOYS_INC",
+              "WASILLA_CAMPAIGN_RALLY_2026_10_13",
+              "DAN_SULLIVAN",
+              "NICK_BEGICH",
+              "MACKENZIE_SCOTT_SPURLOCK",
+              "MO_STRATEGIES_INC",
+              "BLESSINGER_LEGAL_PLLC",
+              "EXECUTIVE_OFFICE_OF_THE_PRESIDENT",
+              "BORIS_EPSHTEYN",
+              "NATIONAL_PARK_SERVICE",
+              "FREEDOM_250_LLC",
+              "CONTINENTAL_STRATEGY_LLC",
+              "WALKER_BARRETT",
+              "JARROD_AGEN",
+              "RICHARD_WALTERS",
+              "JAMES_BLAIR",
+              "TRUMP_PRESIDENTIAL_LIBRARY",
+              "CHRIS_LACIVITA",
+              "MICHAEL_DEAN_COHEN",
+              "GHISLAINE_MAXWELL",
+              "JOHN_DOUGHERTY",
+              "DANIEL_PELLICCIOTTI",
+              "LOU_BARLETTA",
+              "RICK_SANTORUM",
+              "GEORGE_BOCHETTO",
+              "TREVOR_MILTON",
+              "PETER_EDWARD_ROSE",
+              "EPSTEIN_ESTATE",
+              "WARD_SETTLEMENT",
+              "KORY_WILLIS",
+              "PPEI",
+              "ALICE_JOHNSON",
+              "PAM_BONDI",
+              "JUDITH_NEGRON",
+              "EVERLAW",
+              "SHANTRELL_COLLIER",
+              "AFD",
+              "ULRICH_SIEGMUND",
+              "SAXONY_ANHALT_GOVERNMENT"
+            ],
+            "reportLinks": [
+              {
+                "label": "The Crown",
+                "href": "/#the-crown-the-architecture-of-power"
+              },
+              {
+                "href": "/briefs/2026-12-13.html",
+                "label": "December 13 weekly brief"
+              }
+            ],
+            "researchQuestions": [
+              "What is proposed, legally effective, stayed, appealed or implemented?",
+              "What records establish compliance with each operative order?"
+            ],
+            "status": "active",
+            "keywords": [
+              "executive order",
+              "injunction",
+              "court",
+              "appointment",
+              "judicial"
+            ],
+            "createdAt": "2026-09-08",
+            "updatedAt": "2026-12-13"
+          },
+          "reason": "Append dated original-record claims and exact role identities while retaining prior research."
+        },
+        {
+          "collection": "topics",
+          "id": "ownership-disclosures",
+          "before": {
+            "id": "ownership-disclosures",
+            "title": "Ownership & financial disclosures",
+            "description": "Legal entities, beneficial interests, dated holdings and disclosed transactions.",
+            "categoryIds": [
+              "financial-history"
+            ],
+            "entityIds": [
+              "TRUMP",
+              "WLF",
+              "SONS",
+              "KUSHNER",
+              "WITKOFF",
+              "ALT5",
+              "TMTG",
+              "TRUST",
+              "LADDER_CAPITAL",
+              "LADDER_FINANCE",
+              "LADDER_FINANCE_I",
+              "AXOS",
+              "SCHWAB_BANK",
+              "DONALD_TRUMP_JR",
+              "CAPITAL_1789",
+              "ERIC_TRUMP",
+              "ZACH_WITKOFF",
+              "TAE_TECHNOLOGIES",
+              "TRUMP_REVOCABLE_TRUST",
+              "BORIS_EPSHTEYN",
+              "MEREDITH_OROURKE",
+              "NATIONAL_PARK_FOUNDATION",
+              "FREEDOM_250_LLC",
+              "REPUBLIC_OF_SRPSKA",
+              "CONTINENTAL_STRATEGY_LLC",
+              "TREVOR_MILTON",
+              "MAHA_ALLIANCE_C00888172",
+              "TRUMP_47_COMMITTEE_C00867937",
+              "ALT5_DIGITAL",
+              "CONCRETE",
+              "US_BANK_TRUST_NA",
+              "ALLIANCE_ADVISORS",
+              "COINBASE_CREDIT",
+              "BLOCKCHAIN_BVI_II",
+              "DOLOMITE"
+            ],
+            "reportLinks": [
+              {
+                "label": "The Money",
+                "href": "/#the-money-the-profit-architecture"
+              }
+            ],
+            "researchQuestions": [
+              "Who held which disclosed interest at the relevant date?",
+              "Does a cited record establish a transaction, an allegation or a proposed arrangement?"
+            ],
+            "status": "active",
+            "keywords": [
+              "ownership",
+              "disclosure",
+              "SEC",
+              "beneficial owner",
+              "contract",
+              "financing"
+            ],
+            "createdAt": "2026-09-08",
+            "updatedAt": "2026-12-06"
+          },
+          "after": {
+            "id": "ownership-disclosures",
+            "title": "Ownership & financial disclosures",
+            "description": "Legal entities, beneficial interests, dated holdings and disclosed transactions.",
+            "categoryIds": [
+              "financial-history"
+            ],
+            "entityIds": [
+              "TRUMP",
+              "WLF",
+              "SONS",
+              "KUSHNER",
+              "WITKOFF",
+              "ALT5",
+              "TMTG",
+              "TRUST",
+              "LADDER_CAPITAL",
+              "LADDER_FINANCE",
+              "LADDER_FINANCE_I",
+              "AXOS",
+              "SCHWAB_BANK",
+              "DONALD_TRUMP_JR",
+              "CAPITAL_1789",
+              "ERIC_TRUMP",
+              "ZACH_WITKOFF",
+              "TAE_TECHNOLOGIES",
+              "TRUMP_REVOCABLE_TRUST",
+              "BORIS_EPSHTEYN",
+              "MEREDITH_OROURKE",
+              "NATIONAL_PARK_FOUNDATION",
+              "FREEDOM_250_LLC",
+              "REPUBLIC_OF_SRPSKA",
+              "CONTINENTAL_STRATEGY_LLC",
+              "TREVOR_MILTON",
+              "MAHA_ALLIANCE_C00888172",
+              "TRUMP_47_COMMITTEE_C00867937",
+              "ALT5_DIGITAL",
+              "CONCRETE",
+              "US_BANK_TRUST_NA",
+              "ALLIANCE_ADVISORS",
+              "COINBASE_CREDIT",
+              "BLOCKCHAIN_BVI_II",
+              "DOLOMITE",
+              "COREY_CAPLAN"
+            ],
+            "reportLinks": [
+              {
+                "label": "The Money",
+                "href": "/#the-money-the-profit-architecture"
+              },
+              {
+                "href": "/briefs/2026-12-13.html",
+                "label": "December 13 weekly brief"
+              }
+            ],
+            "researchQuestions": [
+              "Who held which disclosed interest at the relevant date?",
+              "Does a cited record establish a transaction, an allegation or a proposed arrangement?"
+            ],
+            "status": "active",
+            "keywords": [
+              "ownership",
+              "disclosure",
+              "SEC",
+              "beneficial owner",
+              "contract",
+              "financing"
+            ],
+            "createdAt": "2026-09-08",
+            "updatedAt": "2026-12-13"
+          },
+          "reason": "Append dated original-record claims and exact role identities while retaining prior research."
+        },
+        {
+          "collection": "topics",
+          "id": "digital-assets",
+          "before": {
+            "id": "digital-assets",
+            "title": "Digital assets & financial entities",
+            "description": "Issuers, transactions, regulatory records and distinct corporate identities.",
+            "categoryIds": [
+              "financial-history"
+            ],
+            "entityIds": [
+              "WLF",
+              "ZHAO",
+              "POLY",
+              "VAULT",
+              "TRUST",
+              "ALT5",
+              "TREASURY",
+              "ERIC_TRUMP",
+              "ZACH_WITKOFF",
+              "CHECKMATE_GOVERNMENT_RELATIONS",
+              "BINANCE_HOLDINGS_LTD",
+              "CHARLES_MCDOWELL",
+              "ALT5_DIGITAL",
+              "CONCRETE",
+              "FINCEN",
+              "MEXC_GLOBAL",
+              "COINBASE_CREDIT",
+              "BLOCKCHAIN_BVI_II",
+              "DOLOMITE"
+            ],
+            "reportLinks": [
+              {
+                "label": "Chapter C: The Family Crypto Empire — WLFI, $TRUMP, USD1, and the Regulators Who Answer to Its Owner",
+                "href": "/#chapter-c-the-family-crypto-empire-wlfi-trump-usd1-and-the-r"
+              },
+              {
+                "label": "Chapter C-2: The Crypto Apparatus — A Forensic Ledger, September 2024 to August 2026",
+                "href": "/#chapter-c-2-the-crypto-apparatus-a-forensic-ledger-september"
+              },
+              {
+                "label": "Chapter F: The Pardon and Access Market",
+                "href": "/#chapter-f-the-pardon-and-access-market"
+              },
+              {
+                "label": "The Money",
+                "href": "/#the-money-the-profit-architecture"
+              }
+            ],
+            "researchQuestions": [
+              "Which entity issued, held or transferred an asset?",
+              "Are figures cash, tokens, revenue, holdings, commitments or completed transfers?"
+            ],
+            "status": "active",
+            "keywords": [
+              "crypto",
+              "token",
+              "stablecoin",
+              "USD1",
+              "WLFI",
+              "digital asset"
+            ],
+            "createdAt": "2026-09-08",
+            "updatedAt": "2026-12-06"
+          },
+          "after": {
+            "id": "digital-assets",
+            "title": "Digital assets & financial entities",
+            "description": "Issuers, transactions, regulatory records and distinct corporate identities.",
+            "categoryIds": [
+              "financial-history"
+            ],
+            "entityIds": [
+              "WLF",
+              "ZHAO",
+              "POLY",
+              "VAULT",
+              "TRUST",
+              "ALT5",
+              "TREASURY",
+              "ERIC_TRUMP",
+              "ZACH_WITKOFF",
+              "CHECKMATE_GOVERNMENT_RELATIONS",
+              "BINANCE_HOLDINGS_LTD",
+              "CHARLES_MCDOWELL",
+              "ALT5_DIGITAL",
+              "CONCRETE",
+              "FINCEN",
+              "MEXC_GLOBAL",
+              "COINBASE_CREDIT",
+              "BLOCKCHAIN_BVI_II",
+              "DOLOMITE",
+              "COREY_CAPLAN"
+            ],
+            "reportLinks": [
+              {
+                "label": "Chapter C: The Family Crypto Empire — WLFI, $TRUMP, USD1, and the Regulators Who Answer to Its Owner",
+                "href": "/#chapter-c-the-family-crypto-empire-wlfi-trump-usd1-and-the-r"
+              },
+              {
+                "label": "Chapter C-2: The Crypto Apparatus — A Forensic Ledger, September 2024 to August 2026",
+                "href": "/#chapter-c-2-the-crypto-apparatus-a-forensic-ledger-september"
+              },
+              {
+                "label": "Chapter F: The Pardon and Access Market",
+                "href": "/#chapter-f-the-pardon-and-access-market"
+              },
+              {
+                "label": "The Money",
+                "href": "/#the-money-the-profit-architecture"
+              },
+              {
+                "href": "/briefs/2026-12-13.html",
+                "label": "December 13 weekly brief"
+              }
+            ],
+            "researchQuestions": [
+              "Which entity issued, held or transferred an asset?",
+              "Are figures cash, tokens, revenue, holdings, commitments or completed transfers?"
+            ],
+            "status": "active",
+            "keywords": [
+              "crypto",
+              "token",
+              "stablecoin",
+              "USD1",
+              "WLFI",
+              "digital asset"
+            ],
+            "createdAt": "2026-09-08",
+            "updatedAt": "2026-12-13"
+          },
+          "reason": "Append dated original-record claims and exact role identities while retaining prior research."
+        },
+        {
+          "collection": "topics",
+          "id": "information-media",
+          "before": {
+            "id": "information-media",
+            "title": "Information & public communication",
+            "description": "Exact statements, media institutions, access rules and attributable evidence.",
+            "categoryIds": [
+              "campaigns"
+            ],
+            "entityIds": [
+              "FCC",
+              "TMTG",
+              "MUSK",
+              "WEIDEL",
+              "AFD",
+              "VANCE"
+            ],
+            "reportLinks": [
+              {
+                "label": "Chapter M: The Media Revenge Campaign — Lawsuits, Licenses, Access, and Subpoenas",
+                "href": "/#chapter-m-the-media-revenge-campaign-lawsuits-licenses-acces"
+              },
+              {
+                "label": "Chapter 15: Technology, Propaganda, and the Information Environment",
+                "href": "/#chapter-15-technology-propaganda-and-the-information-environ"
+              },
+              {
+                "label": "The Ideology",
+                "href": "/#the-ideology-supremacy-politics-and-its-limits"
+              }
+            ],
+            "researchQuestions": [
+              "What was stated, by whom, when and in what context?",
+              "What evidence establishes an institutional effect beyond the statement?"
+            ],
+            "status": "active",
+            "keywords": [
+              "media",
+              "speech",
+              "FCC",
+              "broadcast",
+              "information",
+              "statement"
+            ],
+            "createdAt": "2026-09-08",
+            "updatedAt": "2026-09-08"
+          },
+          "after": {
+            "id": "information-media",
+            "title": "Information & public communication",
+            "description": "Exact statements, media institutions, access rules and attributable evidence.",
+            "categoryIds": [
+              "campaigns"
+            ],
+            "entityIds": [
+              "FCC",
+              "TMTG",
+              "MUSK",
+              "WEIDEL",
+              "AFD",
+              "VANCE",
+              "DOJ",
+              "EVERLAW",
+              "SHANTRELL_COLLIER"
+            ],
+            "reportLinks": [
+              {
+                "label": "Chapter M: The Media Revenge Campaign — Lawsuits, Licenses, Access, and Subpoenas",
+                "href": "/#chapter-m-the-media-revenge-campaign-lawsuits-licenses-acces"
+              },
+              {
+                "label": "Chapter 15: Technology, Propaganda, and the Information Environment",
+                "href": "/#chapter-15-technology-propaganda-and-the-information-environ"
+              },
+              {
+                "label": "The Ideology",
+                "href": "/#the-ideology-supremacy-politics-and-its-limits"
+              },
+              {
+                "href": "/briefs/2026-12-13.html",
+                "label": "December 13 weekly brief"
+              }
+            ],
+            "researchQuestions": [
+              "What was stated, by whom, when and in what context?",
+              "What evidence establishes an institutional effect beyond the statement?"
+            ],
+            "status": "active",
+            "keywords": [
+              "media",
+              "speech",
+              "FCC",
+              "broadcast",
+              "information",
+              "statement"
+            ],
+            "createdAt": "2026-09-08",
+            "updatedAt": "2026-12-13"
+          },
+          "reason": "Append dated original-record claims and exact role identities while retaining prior research."
+        },
+        {
+          "collection": "topics",
+          "id": "enforcement-surveillance",
+          "before": {
+            "id": "enforcement-surveillance",
+            "title": "Enforcement & surveillance",
+            "description": "Authorities, contracts, operational records, populations and oversight.",
+            "categoryIds": [
+              "institutions"
+            ],
+            "entityIds": [
+              "ICE",
+              "GEO",
+              "MEGAHUB",
+              "PALANTIR",
+              "DOJ",
+              "CORECIVIC_INC",
+              "US_DHS_BUYER",
+              "CHICAGO_TITLE"
+            ],
+            "reportLinks": [
+              {
+                "label": "Chapter H: The Warehouse State — Detention as an Industry",
+                "href": "/#chapter-h-the-warehouse-state-detention-as-an-industry"
+              },
+              {
+                "label": "Chapter 14: The Enforcement and Detention Industrial Complex",
+                "href": "/#chapter-14-the-enforcement-and-detention-industrial-complex"
+              },
+              {
+                "label": "Chapter 21-D: The Rendition Pipeline — the Alien Enemies Act, CECOT, and Abrego Garcia",
+                "href": "/#chapter-21-d-the-rendition-pipeline-the-alien-enemies-act-ce"
+              },
+              {
+                "label": "Chapter 21-I: The Surveillance Consolidation",
+                "href": "/#chapter-21-i-the-surveillance-consolidation"
+              },
+              {
+                "label": "Current documentation",
+                "href": "/#current-documentation-2025-july-2026"
+              }
+            ],
+            "researchQuestions": [
+              "Does a source describe a contract ceiling, funded capacity or an operational facility?",
+              "What are the observation date, population definition and oversight findings?"
+            ],
+            "status": "watching",
+            "keywords": [
+              "detention",
+              "ICE",
+              "surveillance",
+              "facility",
+              "GEO",
+              "Palantir"
+            ],
+            "createdAt": "2026-09-08",
+            "updatedAt": "2026-11-22"
+          },
+          "after": {
+            "id": "enforcement-surveillance",
+            "title": "Enforcement & surveillance",
+            "description": "Authorities, contracts, operational records, populations and oversight.",
+            "categoryIds": [
+              "institutions"
+            ],
+            "entityIds": [
+              "ICE",
+              "GEO",
+              "MEGAHUB",
+              "PALANTIR",
+              "DOJ",
+              "CORECIVIC_INC",
+              "US_DHS_BUYER",
+              "CHICAGO_TITLE"
+            ],
+            "reportLinks": [
+              {
+                "label": "Chapter H: The Warehouse State — Detention as an Industry",
+                "href": "/#chapter-h-the-warehouse-state-detention-as-an-industry"
+              },
+              {
+                "label": "Chapter 14: The Enforcement and Detention Industrial Complex",
+                "href": "/#chapter-14-the-enforcement-and-detention-industrial-complex"
+              },
+              {
+                "label": "Chapter 21-D: The Rendition Pipeline — the Alien Enemies Act, CECOT, and Abrego Garcia",
+                "href": "/#chapter-21-d-the-rendition-pipeline-the-alien-enemies-act-ce"
+              },
+              {
+                "label": "Chapter 21-I: The Surveillance Consolidation",
+                "href": "/#chapter-21-i-the-surveillance-consolidation"
+              },
+              {
+                "label": "Current documentation",
+                "href": "/#current-documentation-2025-july-2026"
+              },
+              {
+                "href": "/briefs/2026-12-13.html",
+                "label": "December 13 weekly brief"
+              }
+            ],
+            "researchQuestions": [
+              "Does a source describe a contract ceiling, funded capacity or an operational facility?",
+              "What are the observation date, population definition and oversight findings?"
+            ],
+            "status": "watching",
+            "keywords": [
+              "detention",
+              "ICE",
+              "surveillance",
+              "facility",
+              "GEO",
+              "Palantir"
+            ],
+            "createdAt": "2026-09-08",
+            "updatedAt": "2026-12-13"
+          },
+          "reason": "Append dated original-record claims and exact role identities while retaining prior research."
+        },
+        {
+          "collection": "topics",
+          "id": "war-trade",
+          "before": {
+            "id": "war-trade",
+            "title": "War, trade & international records",
+            "description": "Authorizations, sanctions, trade records, operations and dated outcomes.",
+            "categoryIds": [
+              "foreign-affairs"
+            ],
+            "entityIds": [
+              "IRAN",
+              "RUSSIA",
+              "VZ",
+              "PENTAGON",
+              "UAE",
+              "SAUDI",
+              "QATAR",
+              "PAKISTAN",
+              "TREASURY",
+              "OFAC",
+              "GG_BANK",
+              "GG_LEASING",
+              "GG_PORTFOLIO"
+            ],
+            "reportLinks": [
+              {
+                "label": "Chapter 21-B: The War — The United States, Israel, and Iran (February–July 2026)",
+                "href": "/#chapter-21-b-the-war-the-united-states-israel-and-iran-febru"
+              },
+              {
+                "label": "Chapter 21-J: The External Board — Russia's Draft, Venezuela's Oil",
+                "href": "/#chapter-21-j-the-external-board-russia-s-draft-venezuela-s-o"
+              },
+              {
+                "label": "Chapter 21-P: The Hemisphere — Boat Strikes, a Legal Theory, and a Captured Government",
+                "href": "/#chapter-21-p-the-hemisphere-boat-strikes-a-legal-theory-and-"
+              },
+              {
+                "label": "Chapter 21-Q: China — Tariff Whiplash, TikTok, and the Chip Cut",
+                "href": "/#chapter-21-q-china-tariff-whiplash-tiktok-and-the-chip-cut"
+              },
+              {
+                "label": "Current documentation",
+                "href": "/#current-documentation-2025-july-2026"
+              }
+            ],
+            "researchQuestions": [
+              "Which original records establish the sequence and legal authority?",
+              "Are reported counts and economic measures comparable in period and definition?"
+            ],
+            "status": "active",
+            "keywords": [
+              "war",
+              "trade",
+              "sanction",
+              "tariff",
+              "foreign affairs",
+              "authorization"
+            ],
+            "createdAt": "2026-09-08",
+            "updatedAt": "2026-09-08"
+          },
+          "after": {
+            "id": "war-trade",
+            "title": "War, trade & international records",
+            "description": "Authorizations, sanctions, trade records, operations and dated outcomes.",
+            "categoryIds": [
+              "foreign-affairs"
+            ],
+            "entityIds": [
+              "IRAN",
+              "RUSSIA",
+              "VZ",
+              "PENTAGON",
+              "UAE",
+              "SAUDI",
+              "QATAR",
+              "PAKISTAN",
+              "TREASURY",
+              "OFAC",
+              "GG_BANK",
+              "GG_LEASING",
+              "GG_PORTFOLIO"
+            ],
+            "reportLinks": [
+              {
+                "label": "Chapter 21-B: The War — The United States, Israel, and Iran (February–July 2026)",
+                "href": "/#chapter-21-b-the-war-the-united-states-israel-and-iran-febru"
+              },
+              {
+                "label": "Chapter 21-J: The External Board — Russia's Draft, Venezuela's Oil",
+                "href": "/#chapter-21-j-the-external-board-russia-s-draft-venezuela-s-o"
+              },
+              {
+                "label": "Chapter 21-P: The Hemisphere — Boat Strikes, a Legal Theory, and a Captured Government",
+                "href": "/#chapter-21-p-the-hemisphere-boat-strikes-a-legal-theory-and-"
+              },
+              {
+                "label": "Chapter 21-Q: China — Tariff Whiplash, TikTok, and the Chip Cut",
+                "href": "/#chapter-21-q-china-tariff-whiplash-tiktok-and-the-chip-cut"
+              },
+              {
+                "label": "Current documentation",
+                "href": "/#current-documentation-2025-july-2026"
+              },
+              {
+                "href": "/briefs/2026-12-13.html",
+                "label": "December 13 weekly brief"
+              }
+            ],
+            "researchQuestions": [
+              "Which original records establish the sequence and legal authority?",
+              "Are reported counts and economic measures comparable in period and definition?"
+            ],
+            "status": "active",
+            "keywords": [
+              "war",
+              "trade",
+              "sanction",
+              "tariff",
+              "foreign affairs",
+              "authorization"
+            ],
+            "createdAt": "2026-09-08",
+            "updatedAt": "2026-12-13"
+          },
+          "reason": "Append dated original-record claims and exact role identities while retaining prior research."
+        },
+        {
+          "collection": "topics",
+          "id": "civil-society",
+          "before": {
+            "id": "civil-society",
+            "title": "Civic institutions & responses",
+            "description": "Public records concerning civil institutions, legal challenges and subsequent actions.",
+            "categoryIds": [
+              "institutions",
+              "campaigns"
+            ],
+            "entityIds": [
+              "FREEDOM_250_LLC",
+              "TMTG",
+              "MEREDITH_OROURKE",
+              "NATIONAL_PARK_FOUNDATION",
+              "NATIONAL_PARK_SERVICE"
+            ],
+            "reportLinks": [
+              {
+                "label": "Chapter 21-E: The Capture of Civil Society — Law, the Academy, and the Press",
+                "href": "/#chapter-21-e-the-capture-of-civil-society-law-the-academy-an"
+              },
+              {
+                "label": "Chapter 21-H: The 43-Day Shutdown and the Affordability Revolt",
+                "href": "/#chapter-21-h-the-43-day-shutdown-and-the-affordability-revol"
+              },
+              {
+                "label": "Chapter 8: What Scholars Tell Us About Democratic Erosion",
+                "href": "/#chapter-8-what-scholars-tell-us-about-democratic-erosion"
+              },
+              {
+                "label": "The honest assessment",
+                "href": "/#the-honest-assessment"
+              }
+            ],
+            "researchQuestions": [
+              "Which actions were implemented, revised, challenged or reversed?",
+              "What alternative explanations and relevant comparison cases exist?"
+            ],
+            "status": "watching",
+            "keywords": [
+              "civil society",
+              "university",
+              "protest",
+              "litigation",
+              "institution"
+            ],
+            "createdAt": "2026-09-08",
+            "updatedAt": "2026-11-03"
+          },
+          "after": {
+            "id": "civil-society",
+            "title": "Civic institutions & responses",
+            "description": "Public records concerning civil institutions, legal challenges and subsequent actions.",
+            "categoryIds": [
+              "institutions",
+              "campaigns"
+            ],
+            "entityIds": [
+              "FREEDOM_250_LLC",
+              "TMTG",
+              "MEREDITH_OROURKE",
+              "NATIONAL_PARK_FOUNDATION",
+              "NATIONAL_PARK_SERVICE",
+              "ICE"
+            ],
+            "reportLinks": [
+              {
+                "label": "Chapter 21-E: The Capture of Civil Society — Law, the Academy, and the Press",
+                "href": "/#chapter-21-e-the-capture-of-civil-society-law-the-academy-an"
+              },
+              {
+                "label": "Chapter 21-H: The 43-Day Shutdown and the Affordability Revolt",
+                "href": "/#chapter-21-h-the-43-day-shutdown-and-the-affordability-revol"
+              },
+              {
+                "label": "Chapter 8: What Scholars Tell Us About Democratic Erosion",
+                "href": "/#chapter-8-what-scholars-tell-us-about-democratic-erosion"
+              },
+              {
+                "label": "The honest assessment",
+                "href": "/#the-honest-assessment"
+              },
+              {
+                "href": "/briefs/2026-12-13.html",
+                "label": "December 13 weekly brief"
+              }
+            ],
+            "researchQuestions": [
+              "Which actions were implemented, revised, challenged or reversed?",
+              "What alternative explanations and relevant comparison cases exist?"
+            ],
+            "status": "watching",
+            "keywords": [
+              "civil society",
+              "university",
+              "protest",
+              "litigation",
+              "institution"
+            ],
+            "createdAt": "2026-09-08",
+            "updatedAt": "2026-12-13"
+          },
+          "reason": "Append dated original-record claims and exact role identities while retaining prior research."
+        },
+        {
+          "collection": "topics",
+          "id": "technology-infrastructure",
+          "before": {
+            "id": "technology-infrastructure",
+            "title": "Technology & infrastructure",
+            "description": "Companies, procurement, infrastructure commitments and implementation records.",
+            "categoryIds": [
+              "financial-history",
+              "institutions"
+            ],
+            "entityIds": [
+              "STARGATE",
+              "PALANTIR",
+              "FCC",
+              "G42",
+              "INCEPTION42",
+              "OPENAI",
+              "US_DOE",
+              "RTI_TECHWERX"
+            ],
+            "reportLinks": [
+              {
+                "label": "Chapter 15: Technology, Propaganda, and the Information Environment",
+                "href": "/#chapter-15-technology-propaganda-and-the-information-environ"
+              },
+              {
+                "label": "Chapter 21-I: The Surveillance Consolidation",
+                "href": "/#chapter-21-i-the-surveillance-consolidation"
+              },
+              {
+                "label": "Chapter K: The Network Map — Every Actor, Every Edge, Graded by Evidence",
+                "href": "/#chapter-k-the-network-map-every-actor-every-edge-graded-by-e"
+              },
+              {
+                "label": "The Money",
+                "href": "/#the-money-the-profit-architecture"
+              }
+            ],
+            "researchQuestions": [
+              "Is a figure an announcement, financing commitment, contract or completed expenditure?",
+              "Which parties, obligations and implementation dates are documented?"
+            ],
+            "status": "watching",
+            "keywords": [
+              "technology",
+              "data center",
+              "infrastructure",
+              "procurement",
+              "Stargate"
+            ],
+            "createdAt": "2026-09-08",
+            "updatedAt": "2026-11-29"
+          },
+          "after": {
+            "id": "technology-infrastructure",
+            "title": "Technology & infrastructure",
+            "description": "Companies, procurement, infrastructure commitments and implementation records.",
+            "categoryIds": [
+              "financial-history",
+              "institutions"
+            ],
+            "entityIds": [
+              "STARGATE",
+              "PALANTIR",
+              "FCC",
+              "G42",
+              "INCEPTION42",
+              "OPENAI",
+              "US_DOE",
+              "RTI_TECHWERX",
+              "WLF",
+              "DOLOMITE",
+              "DOJ",
+              "EVERLAW",
+              "SHANTRELL_COLLIER"
+            ],
+            "reportLinks": [
+              {
+                "label": "Chapter 15: Technology, Propaganda, and the Information Environment",
+                "href": "/#chapter-15-technology-propaganda-and-the-information-environ"
+              },
+              {
+                "label": "Chapter 21-I: The Surveillance Consolidation",
+                "href": "/#chapter-21-i-the-surveillance-consolidation"
+              },
+              {
+                "label": "Chapter K: The Network Map — Every Actor, Every Edge, Graded by Evidence",
+                "href": "/#chapter-k-the-network-map-every-actor-every-edge-graded-by-e"
+              },
+              {
+                "label": "The Money",
+                "href": "/#the-money-the-profit-architecture"
+              },
+              {
+                "href": "/briefs/2026-12-13.html",
+                "label": "December 13 weekly brief"
+              }
+            ],
+            "researchQuestions": [
+              "Is a figure an announcement, financing commitment, contract or completed expenditure?",
+              "Which parties, obligations and implementation dates are documented?"
+            ],
+            "status": "watching",
+            "keywords": [
+              "technology",
+              "data center",
+              "infrastructure",
+              "procurement",
+              "Stargate"
+            ],
+            "createdAt": "2026-09-08",
+            "updatedAt": "2026-12-13"
+          },
+          "reason": "Append dated original-record claims and exact role identities while retaining prior research."
+        },
+        {
+          "collection": "topics",
+          "id": "corrections-provenance",
+          "before": {
+            "id": "corrections-provenance",
+            "title": "Corrections & source provenance",
+            "description": "Current and superseded claims, source identity and retained research history.",
+            "categoryIds": [
+              "evidence"
+            ],
+            "entityIds": [],
+            "reportLinks": [
+              {
+                "label": "Permanent correction ledger",
+                "href": "/#u-corrections"
+              }
+            ],
+            "researchQuestions": [
+              "Which earlier claim has been superseded, and by what original record?",
+              "Does a source establish an underlying fact, an assertion or an allegation?"
+            ],
+            "status": "watching",
+            "keywords": [
+              "correction",
+              "provenance",
+              "source",
+              "retraction",
+              "accession"
+            ],
+            "createdAt": "2026-09-08",
+            "updatedAt": "2026-09-08"
+          },
+          "after": {
+            "id": "corrections-provenance",
+            "title": "Corrections & source provenance",
+            "description": "Current and superseded claims, source identity and retained research history.",
+            "categoryIds": [
+              "evidence"
+            ],
+            "entityIds": [],
+            "reportLinks": [
+              {
+                "label": "Permanent correction ledger",
+                "href": "/#u-corrections"
+              },
+              {
+                "href": "/briefs/2026-12-13.html",
+                "label": "December 13 weekly brief"
+              }
+            ],
+            "researchQuestions": [
+              "Which earlier claim has been superseded, and by what original record?",
+              "Does a source establish an underlying fact, an assertion or an allegation?"
+            ],
+            "status": "watching",
+            "keywords": [
+              "correction",
+              "provenance",
+              "source",
+              "retraction",
+              "accession"
+            ],
+            "createdAt": "2026-09-08",
+            "updatedAt": "2026-12-13"
+          },
+          "reason": "Append dated original-record claims and exact role identities while retaining prior research."
+        },
+        {
+          "collection": "topics",
+          "id": "pay-to-play-corruption",
+          "before": {
+            "id": "pay-to-play-corruption",
+            "title": "Pay-to-play & corruption",
+            "presentation": "report-guide",
+            "description": "Follow money, access and official decisions across the report: family businesses, diplomatic interests, foreign-state revenue, pardons and the records connecting them.",
+            "categoryIds": [
+              "financial-history",
+              "institutions"
+            ],
+            "entityIds": [
+              "TRUMP",
+              "WLF",
+              "DONALD_TRUMP_JR",
+              "ERIC_TRUMP",
+              "KUSHNER",
+              "WITKOFF",
+              "ZACH_WITKOFF",
+              "ALT5",
+              "TRUST",
+              "ZHAO",
+              "CAPITAL_1789",
+              "TMTG",
+              "FREEDOM_250_LLC",
+              "CHEVRON_USA",
+              "RTX_CORP",
+              "UMAR_KREMLEV",
+              "SAMUEL_BENJAMIN_BANKMAN_FRIED",
+              "DOJ",
+              "ANDEAN_MEDJEDOVIC",
+              "JM_BURKMAN_ASSOCIATES_LLC",
+              "ELIZABETH_STINEBAUGH",
+              "MEGAN_MILLER",
+              "CHRISTINA_LASSITER",
+              "CHECKMATE_GOVERNMENT_RELATIONS",
+              "BINANCE_HOLDINGS_LTD",
+              "CHARLES_MCDOWELL",
+              "ADMINISTRATION_PERSONNEL",
+              "MUSK",
+              "MIKE_DAVIS",
+              "ZACHARY_JOHN_CZUBAK",
+              "PATRICK_THOMAS_FLEMING",
+              "MICHAEL_WAYNE_HANZUK_II",
+              "ARM_RIPPIN_TOYS_INC",
+              "WASILLA_CAMPAIGN_RALLY_2026_10_13",
+              "DAN_SULLIVAN",
+              "NICK_BEGICH",
+              "MACKENZIE_SCOTT_SPURLOCK",
+              "MO_STRATEGIES_INC",
+              "BLESSINGER_LEGAL_PLLC",
+              "EXECUTIVE_OFFICE_OF_THE_PRESIDENT",
+              "BORIS_EPSHTEYN",
+              "REPUBLIC_OF_SRPSKA",
+              "CONTINENTAL_STRATEGY_LLC",
+              "WALKER_BARRETT",
+              "JARROD_AGEN",
+              "RICHARD_WALTERS",
+              "JAMES_BLAIR",
+              "TRUMP_PRESIDENTIAL_LIBRARY",
+              "CHRIS_LACIVITA",
+              "MICHAEL_DEAN_COHEN",
+              "GHISLAINE_MAXWELL",
+              "JOHN_DOUGHERTY",
+              "DANIEL_PELLICCIOTTI",
+              "LOU_BARLETTA",
+              "RICK_SANTORUM",
+              "GEORGE_BOCHETTO",
+              "TREVOR_MILTON",
+              "MAHA_ALLIANCE_C00888172",
+              "TRUMP_47_COMMITTEE_C00867937",
+              "RICHARD_BLUMENTHAL",
+              "PETER_EDWARD_ROSE",
+              "KORY_WILLIS",
+              "PPEI",
+              "ALICE_JOHNSON",
+              "PAM_BONDI",
+              "JUDITH_NEGRON"
+            ],
+            "reportLinks": [
+              {
+                "label": "The Money: the profit architecture",
+                "href": "/#the-money-the-profit-architecture"
+              },
+              {
+                "label": "Chapter C: the family crypto empire",
+                "href": "/#chapter-c-the-family-crypto-empire-wlfi-trump-usd1-and-the-r"
+              },
+              {
+                "label": "Chapter C-2: the crypto apparatus",
+                "href": "/#chapter-c-2-the-crypto-apparatus-a-forensic-ledger-september"
+              },
+              {
+                "label": "Chapter D: the envoy economy",
+                "href": "/#chapter-d-the-envoy-economy-kushner-the-witkoffs-and-diploma"
+              },
+              {
+                "label": "Chapter E: foreign-state revenue",
+                "href": "/#chapter-e-foreign-state-revenue-the-jet-the-gulf-and-the-emo"
+              },
+              {
+                "label": "Chapter E-2: the Qatar file",
+                "href": "/#chapter-e-2-the-qatar-file-a-security-guarantee-a-jet-a-reso"
+              },
+              {
+                "label": "Chapter E-3: the Argentina channel",
+                "href": "/#chapter-e-3-the-argentina-channel-a-40-billion-bailout-and-a"
+              },
+              {
+                "label": "Chapter F: the pardon and access market",
+                "href": "/#chapter-f-the-pardon-and-access-market"
+              },
+              {
+                "label": "Chapter G: war finance",
+                "href": "/#chapter-g-war-finance-prediction-markets-defense-portfolios-"
+              },
+              {
+                "label": "Chapter G-2: five follow-the-money streams",
+                "href": "/#chapter-g-2-five-follow-the-money-streams"
+              },
+              {
+                "label": "Chapter I: what the money architecture adds up to",
+                "href": "/#chapter-i-the-sum-what-the-money-architecture-adds-up-to"
+              }
+            ],
+            "researchQuestions": [
+              "Who paid whom, through which legal entity, and when?",
+              "Which access, appointment, pardon, contract or policy decision followed, and what do the original records establish?",
+              "What evidence connects a payment or financial interest to an official act, and what alternative explanations or denials must be tested?",
+              "Which earlier cases and cross-report connections help explain the consequences and the next records to investigate?"
+            ],
+            "status": "active",
+            "keywords": [
+              "pay-to-play",
+              "corruption",
+              "payments",
+              "access",
+              "pardons",
+              "foreign-state revenue",
+              "conflicts of interest",
+              "official decisions"
+            ],
+            "createdAt": "2026-09-23",
+            "updatedAt": "2026-12-06"
+          },
+          "after": {
+            "id": "pay-to-play-corruption",
+            "title": "Pay-to-play & corruption",
+            "presentation": "report-guide",
+            "description": "Follow money, access and official decisions across the report: family businesses, diplomatic interests, foreign-state revenue, pardons and the records connecting them.",
+            "categoryIds": [
+              "financial-history",
+              "institutions"
+            ],
+            "entityIds": [
+              "TRUMP",
+              "WLF",
+              "DONALD_TRUMP_JR",
+              "ERIC_TRUMP",
+              "KUSHNER",
+              "WITKOFF",
+              "ZACH_WITKOFF",
+              "ALT5",
+              "TRUST",
+              "ZHAO",
+              "CAPITAL_1789",
+              "TMTG",
+              "FREEDOM_250_LLC",
+              "CHEVRON_USA",
+              "RTX_CORP",
+              "UMAR_KREMLEV",
+              "SAMUEL_BENJAMIN_BANKMAN_FRIED",
+              "DOJ",
+              "ANDEAN_MEDJEDOVIC",
+              "JM_BURKMAN_ASSOCIATES_LLC",
+              "ELIZABETH_STINEBAUGH",
+              "MEGAN_MILLER",
+              "CHRISTINA_LASSITER",
+              "CHECKMATE_GOVERNMENT_RELATIONS",
+              "BINANCE_HOLDINGS_LTD",
+              "CHARLES_MCDOWELL",
+              "ADMINISTRATION_PERSONNEL",
+              "MUSK",
+              "MIKE_DAVIS",
+              "ZACHARY_JOHN_CZUBAK",
+              "PATRICK_THOMAS_FLEMING",
+              "MICHAEL_WAYNE_HANZUK_II",
+              "ARM_RIPPIN_TOYS_INC",
+              "WASILLA_CAMPAIGN_RALLY_2026_10_13",
+              "DAN_SULLIVAN",
+              "NICK_BEGICH",
+              "MACKENZIE_SCOTT_SPURLOCK",
+              "MO_STRATEGIES_INC",
+              "BLESSINGER_LEGAL_PLLC",
+              "EXECUTIVE_OFFICE_OF_THE_PRESIDENT",
+              "BORIS_EPSHTEYN",
+              "REPUBLIC_OF_SRPSKA",
+              "CONTINENTAL_STRATEGY_LLC",
+              "WALKER_BARRETT",
+              "JARROD_AGEN",
+              "RICHARD_WALTERS",
+              "JAMES_BLAIR",
+              "TRUMP_PRESIDENTIAL_LIBRARY",
+              "CHRIS_LACIVITA",
+              "MICHAEL_DEAN_COHEN",
+              "GHISLAINE_MAXWELL",
+              "JOHN_DOUGHERTY",
+              "DANIEL_PELLICCIOTTI",
+              "LOU_BARLETTA",
+              "RICK_SANTORUM",
+              "GEORGE_BOCHETTO",
+              "TREVOR_MILTON",
+              "MAHA_ALLIANCE_C00888172",
+              "TRUMP_47_COMMITTEE_C00867937",
+              "RICHARD_BLUMENTHAL",
+              "PETER_EDWARD_ROSE",
+              "KORY_WILLIS",
+              "PPEI",
+              "ALICE_JOHNSON",
+              "PAM_BONDI",
+              "JUDITH_NEGRON"
+            ],
+            "reportLinks": [
+              {
+                "label": "The Money: the profit architecture",
+                "href": "/#the-money-the-profit-architecture"
+              },
+              {
+                "label": "Chapter C: the family crypto empire",
+                "href": "/#chapter-c-the-family-crypto-empire-wlfi-trump-usd1-and-the-r"
+              },
+              {
+                "label": "Chapter C-2: the crypto apparatus",
+                "href": "/#chapter-c-2-the-crypto-apparatus-a-forensic-ledger-september"
+              },
+              {
+                "label": "Chapter D: the envoy economy",
+                "href": "/#chapter-d-the-envoy-economy-kushner-the-witkoffs-and-diploma"
+              },
+              {
+                "label": "Chapter E: foreign-state revenue",
+                "href": "/#chapter-e-foreign-state-revenue-the-jet-the-gulf-and-the-emo"
+              },
+              {
+                "label": "Chapter E-2: the Qatar file",
+                "href": "/#chapter-e-2-the-qatar-file-a-security-guarantee-a-jet-a-reso"
+              },
+              {
+                "label": "Chapter E-3: the Argentina channel",
+                "href": "/#chapter-e-3-the-argentina-channel-a-40-billion-bailout-and-a"
+              },
+              {
+                "label": "Chapter F: the pardon and access market",
+                "href": "/#chapter-f-the-pardon-and-access-market"
+              },
+              {
+                "label": "Chapter G: war finance",
+                "href": "/#chapter-g-war-finance-prediction-markets-defense-portfolios-"
+              },
+              {
+                "label": "Chapter G-2: five follow-the-money streams",
+                "href": "/#chapter-g-2-five-follow-the-money-streams"
+              },
+              {
+                "label": "Chapter I: what the money architecture adds up to",
+                "href": "/#chapter-i-the-sum-what-the-money-architecture-adds-up-to"
+              },
+              {
+                "href": "/briefs/2026-12-13.html",
+                "label": "December 13 weekly brief"
+              }
+            ],
+            "researchQuestions": [
+              "Who paid whom, through which legal entity, and when?",
+              "Which access, appointment, pardon, contract or policy decision followed, and what do the original records establish?",
+              "What evidence connects a payment or financial interest to an official act, and what alternative explanations or denials must be tested?",
+              "Which earlier cases and cross-report connections help explain the consequences and the next records to investigate?"
+            ],
+            "status": "active",
+            "keywords": [
+              "pay-to-play",
+              "corruption",
+              "payments",
+              "access",
+              "pardons",
+              "foreign-state revenue",
+              "conflicts of interest",
+              "official decisions"
+            ],
+            "createdAt": "2026-09-23",
+            "updatedAt": "2026-12-13"
+          },
+          "reason": "Append dated original-record claims and exact role identities while retaining prior research."
         }
       ]
     }
