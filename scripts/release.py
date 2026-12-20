@@ -121,7 +121,7 @@ def publish(root, production, run_token=None):
                 vc(["link", "--project", PROJECT, "--yes"], site)
                 if live_main(root) != sha:
                     raise ValueError("live main moved before deployment; build a new reviewed release")
-                args = ["deploy", "--yes", "--format=json", "--meta", f"gitCommitSha={sha}",
+                args = ["deploy", "--archive=tgz", "--yes", "--format=json", "--meta", f"gitCommitSha={sha}",
                         "--meta", f"architectureMainSha={sha}"]
                 if production:
                     args += ["--prod", "--skip-domain"]
