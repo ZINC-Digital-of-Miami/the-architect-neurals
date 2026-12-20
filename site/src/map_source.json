@@ -1230,6 +1230,24 @@
       "sub": "State executive · distinct from federal government",
       "core": false,
       "flag": ""
+    },
+    "MICHL_BINDERBAUER": {
+      "x": -250,
+      "y": 3900,
+      "r": 48,
+      "name": "MICHL BINDERBAUER",
+      "sub": "TMTG co-CEO and director · December 16, 2026",
+      "core": false,
+      "flag": ""
+    },
+    "BINDERBAUER_FAMILY_TRUST_2016": {
+      "x": 200,
+      "y": 3900,
+      "r": 48,
+      "name": "BINDERBAUER FAMILY TRUST",
+      "sub": "Trust dated 2016 · 289,916 TMTG shares reported Dec 16",
+      "core": false,
+      "flag": ""
     }
   },
   "edges": [
@@ -2348,6 +2366,30 @@
       "SAXONY_ANHALT_GOVERNMENT",
       "A",
       "Elected minister-president · Dec 8, 2026"
+    ],
+    [
+      "TMTG",
+      "TAE_TECHNOLOGIES",
+      "A",
+      "Wholly owned subsidiary · closed Dec 16, 2026"
+    ],
+    [
+      "MICHL_BINDERBAUER",
+      "TMTG",
+      "A",
+      "Co-CEO and director · Dec 16, 2026"
+    ],
+    [
+      "BINDERBAUER_FAMILY_TRUST_2016",
+      "TMTG",
+      "A",
+      "289,916 common shares · Dec 16, 2026"
+    ],
+    [
+      "MICHL_BINDERBAUER",
+      "BINDERBAUER_FAMILY_TRUST_2016",
+      "A",
+      "Co-trustee with spouse · Form 4, Dec 18"
     ]
   ]
 }

@@ -10,7 +10,7 @@ presentation of a protected accumulated report, not permission to rewrite that r
   **live remote main**, queried with `git ls-remote origin refs/heads/main` before decisions.
 - Live delivery: `https://the-architecture-neurals.vercel.app/`.
 - Vercel project: `the-architecture`; scope: `zincdigitalofmiamis-projects`.
-- Saved project: `/Users/zincdigital/Documents/the architect neural`.
+- Saved project: `/Volumes/Satechi Hub/the architect neural`.
 - The report is Kirk Musick's accumulated work. Read its original source before making a
   claim about it; distinguish its historical assertions from newly verified findings.
 
