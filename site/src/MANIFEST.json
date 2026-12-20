@@ -2,22 +2,22 @@
  "site": "https://the-architecture-neurals.vercel.app",
  "vercel_project": "the-architecture",
  "vercel_team": "zincdigitalofmiamis-projects",
- "current_through": "2026-12-13",
+ "current_through": "2026-12-20",
  "master_edition": "2026-08-22",
  "counts": {
   "agents": 8,
-  "briefs": 18,
+  "briefs": 19,
   "corrections": 21,
   "clocks": 12,
-  "map_nodes": 140,
-  "map_edges": 186,
-  "index_bytes": 1045561
+  "map_nodes": 142,
+  "map_edges": 190,
+  "index_bytes": 1069000
  },
  "files": [
   {
    "path": "AGENT_INSTRUCTIONS.md",
-   "bytes": 17339,
-   "sha256": "f0926a3da9db6e8edf256f9e76d2ac38f82091cc226ec58d451de586187e10ca"
+   "bytes": 17331,
+   "sha256": "62af2b6ddf82dd215a1f8af71d7cce3749e87f51300e664d0fa38868c075c2f8"
   },
   {
    "path": "AUTOMATED_RUN_TASK.md",
@@ -165,6 +165,11 @@
    "sha256": "ff03b9ae5e3970835cec7770be834303fa1d8554e696fa1c7b3f4064627994a9"
   },
   {
+   "path": "briefs/2026-12-20.html",
+   "bytes": 21622,
+   "sha256": "1ffd2b5f91154ca082ab15c66d1a3c08b684791b7d7c3b421f705bbcc8db5af0"
+  },
+  {
    "path": "briefs/_TEMPLATE.html",
    "bytes": 5788,
    "sha256": "91e3ef93168f086467f74d1fc3c1b8ccce6e6dd4b2621ee8fba1e45c05456d1e"
@@ -201,8 +206,8 @@
   },
   {
    "path": "map_source.json",
-   "bytes": 47396,
-   "sha256": "6ded47b485748c23e53d734aae89c5b34ded8c1d35fd5bcdb8a2c53fbdef9490"
+   "bytes": 48350,
+   "sha256": "ed07cefaf78093f6d14a9d3b92cdc5f2c048af2946eba5c5e11643e3421fc221"
   },
   {
    "path": "mapgen.js",
@@ -221,8 +226,8 @@
   },
   {
    "path": "neural_data.json",
-   "bytes": 29316,
-   "sha256": "28f48570f114a9f0c544996de537719f2468609050147351273446207f124975"
+   "bytes": 29973,
+   "sha256": "ad7310b1be0f2a29d29d921e5e9823bcfb6fc8285d34fbb6eb711819d46c981c"
   },
   {
    "path": "neural_map.html",
@@ -231,8 +236,8 @@
   },
   {
    "path": "neural_svg.frag",
-   "bytes": 261910,
-   "sha256": "2698934e7ea980743ad89b5f1edcd14c950b8d4ad10934f6ed4bc43801f58095"
+   "bytes": 267000,
+   "sha256": "683c54fb9abfff35acd4ad349b3a6d9907797e3831541ff055e79b05d5512860"
   },
   {
    "path": "pull_src.sh",
@@ -256,8 +261,8 @@
   },
   {
    "path": "research_registry.json",
-   "bytes": 994339,
-   "sha256": "63a772dcd0b7c47d5f85fe06f29fe844a1073e04a5cd1f631274f7ddde9b6ce8"
+   "bytes": 1058132,
+   "sha256": "11f277cb91a0bc0dc343610bc134d08692ca043d73444fa31571708606fc80c2"
   },
   {
    "path": "research_registry.py",
@@ -281,8 +286,8 @@
   },
   {
    "path": "update_part2.html",
-   "bytes": 72197,
-   "sha256": "537aaaef5235bd1dce269d672c6957439c0a595de4b57df8e881e87bd60e7c29"
+   "bytes": 73638,
+   "sha256": "4ae36c4237d9138ad1055a5acd10bb51d1cbec0e6fe5f4de90c2e2478f17c99c"
   }
  ]
 }
