@@ -2,16 +2,16 @@
  "site": "https://the-architecture-neurals.vercel.app",
  "vercel_project": "the-architecture",
  "vercel_team": "zincdigitalofmiamis-projects",
- "current_through": "2026-12-20",
+ "current_through": "2026-12-27",
  "master_edition": "2026-08-22",
  "counts": {
   "agents": 8,
-  "briefs": 19,
+  "briefs": 20,
   "corrections": 21,
   "clocks": 12,
-  "map_nodes": 142,
-  "map_edges": 190,
-  "index_bytes": 1069000
+  "map_nodes": 154,
+  "map_edges": 206,
+  "index_bytes": 1092544
  },
  "files": [
   {
@@ -170,6 +170,11 @@
    "sha256": "1ffd2b5f91154ca082ab15c66d1a3c08b684791b7d7c3b421f705bbcc8db5af0"
   },
   {
+   "path": "briefs/2026-12-27.html",
+   "bytes": 21825,
+   "sha256": "39f2c93b5566df40f13b21641a28cd871b6a70d28f4ae6d1848b816ddd5d4d9d"
+  },
+  {
    "path": "briefs/_TEMPLATE.html",
    "bytes": 5788,
    "sha256": "91e3ef93168f086467f74d1fc3c1b8ccce6e6dd4b2621ee8fba1e45c05456d1e"
@@ -206,8 +211,8 @@
   },
   {
    "path": "map_source.json",
-   "bytes": 48350,
-   "sha256": "ed07cefaf78093f6d14a9d3b92cdc5f2c048af2946eba5c5e11643e3421fc221"
+   "bytes": 54320,
+   "sha256": "2e0c01a3663be208ceae9c86996375d1bbbad6d1a0a7de07cf053c6aab6862a5"
   },
   {
    "path": "mapgen.js",
@@ -226,8 +231,8 @@
   },
   {
    "path": "neural_data.json",
-   "bytes": 29973,
-   "sha256": "ad7310b1be0f2a29d29d921e5e9823bcfb6fc8285d34fbb6eb711819d46c981c"
+   "bytes": 33032,
+   "sha256": "4e068700017777c6e0e5b221baf37437abf3c20fcd3b3de3523ffd5a8432470a"
   },
   {
    "path": "neural_map.html",
@@ -236,8 +241,8 @@
   },
   {
    "path": "neural_svg.frag",
-   "bytes": 267000,
-   "sha256": "683c54fb9abfff35acd4ad349b3a6d9907797e3831541ff055e79b05d5512860"
+   "bytes": 290854,
+   "sha256": "2084be5c66a38ef4ac3fc6f838430ef70e959c2017d34f4d910dad6283d17508"
   },
   {
    "path": "pull_src.sh",
@@ -261,8 +266,8 @@
   },
   {
    "path": "research_registry.json",
-   "bytes": 1058132,
-   "sha256": "11f277cb91a0bc0dc343610bc134d08692ca043d73444fa31571708606fc80c2"
+   "bytes": 1148278,
+   "sha256": "bc2f535f86512a874004de2569bbd218fa67b9aac91e5a474f963d7f2c0a982b"
   },
   {
    "path": "research_registry.py",
@@ -286,8 +291,8 @@
   },
   {
    "path": "update_part2.html",
-   "bytes": 73638,
-   "sha256": "4ae36c4237d9138ad1055a5acd10bb51d1cbec0e6fe5f4de90c2e2478f17c99c"
+   "bytes": 74981,
+   "sha256": "ad2c508096f75e661c5e59e80de06c07c148f3778b6e57635cc2e1cab3a4ff5b"
   }
  ]
 }
